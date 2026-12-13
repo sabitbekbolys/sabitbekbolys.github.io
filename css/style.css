@@ -155,6 +155,13 @@ sub, sup { font-size: .68em; line-height: 0; }
   .nav { gap: 1.1rem; }
   .nav a { font-size: .875rem; }
 }
+@media (62rem < width <= 76rem) {
+  .topbar-inner:lang(kk) { margin-inline: 4vw; gap: .85rem; }
+  .brand:lang(kk) { font-size: 1.25rem; gap: .5rem; }
+  .brand-mark:lang(kk) { width: 2.25rem; }
+  .nav:lang(kk) { gap: clamp(.75rem, 6vw - 3rem, 1.2rem); }
+  .nav:lang(kk) a { font-size: .875rem; }
+}
 @media (max-width: 62rem) {
   :root { --bar: 4.25rem; --side: 6vw; }
   .topbar-inner { flex-wrap: wrap; gap: 0 1rem; }
@@ -222,7 +229,7 @@ sub, sup { font-size: .68em; line-height: 0; }
   .hero:lang(kk) h1 { font-size: clamp(3rem, 5.7vw, 5.1rem); }
 }
 .hero-content { position: relative; pointer-events: none; padding-block: 4.5rem; }
-.hero-content a { pointer-events: auto; }
+.hero-content :is(a, button) { pointer-events: auto; }
 .hero-content :is(h1, p) { pointer-events: auto; width: fit-content; }
 .eyebrow, .contents p {
   font-size: .76rem;
@@ -435,6 +442,45 @@ h1 { margin: 1.3rem 0 1.05rem -.028em; font-size: clamp(3.2rem, 6.1vw, 5.65rem);
 .video-title a { color: inherit; }
 .video-meta { font-size: .85rem; }
 
+/* Contact */
+:root:not([data-theme]) [data-contact] { display: none; }
+.footer [data-contact] { color: var(--blue); text-underline-offset: .2em; }
+.footer [data-contact]:hover { color: var(--strong); text-decoration: underline; }
+.contact-dialog {
+  color: var(--muted);
+  background: var(--paper);
+  width: min(26rem, 92vw);
+  padding: clamp(1.1rem, 5vw, 2rem);
+  border: 1px solid var(--border);
+  border-radius: .9rem;
+  box-shadow: 0 1rem 5rem #09163038;
+}
+.contact-dialog::backdrop { background: #07163380; }
+.contact-dialog form, .contact-actions { display: flex; align-items: center; gap: .75rem; }
+.contact-dialog form { justify-content: space-between; }
+.contact-dialog h2 { font-size: 2rem; }
+.contact-close {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--surface);
+}
+.contact-close:hover { color: var(--blue); }
+.contact-parts {
+  margin-block: 1.25rem;
+  padding: .8rem;
+  color: var(--ink);
+  background: var(--surface);
+  border-radius: .45rem;
+  text-align: center;
+  font-weight: 500;
+}
+.contact-parts span { color: var(--muted); font-weight: 400; }
+.contact-actions { flex-wrap: wrap; }
+.contact-actions .button { flex: 1 1 8rem; padding-inline: .65rem; }
+
 /* Footer */
 .footer {
   padding: 3.5rem 0;
@@ -494,7 +540,8 @@ h1 { margin: 1.3rem 0 1.05rem -.028em; font-size: clamp(3.2rem, 6.1vw, 5.65rem);
     color-scheme: light;
   }
   html, body { font-size: 10pt; }
-  .topbar, #wave, .wave-controls, .contents, .actions, .button, .skip, .footer-links { display: none; }
+  .topbar, #wave, .wave-controls, .contents, .actions, .button, .skip, .footer-links,
+  [data-contact], .contact-dialog, .contact-dialog::backdrop { display: none; }
   .hero, .banner, .footer, #research { display: block; min-height: 0; background: none; padding: 0; }
   .hero-content, .banner .hero-content, .section { padding: 1rem 0; }
   .document { display: block; }

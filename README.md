@@ -20,11 +20,16 @@ Visitors can pause and resume the animation. It starts still when the device
 requests reduced motion and stops rendering offscreen or in hidden tabs.
 The site content and navigation also work without JavaScript.
 
+The Contact dialog requires JavaScript. It shows a masked address after a
+visitor opens it and assembles the full address only for copying or writing
+an email. Keep the address out of HTML and `llms.txt`. This deters basic
+scrapers, but anyone with access to the site scripts can recover the address.
+
 ## Structure
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Hero + about, research interests, news, selected publications |
+| `index.html` | Home, research interests, news, selected publications |
 | `publications.html` | Full list: preprints, journal articles, work in progress |
 | `teaching.html` | Courses, curriculum development and teaching assistantships |
 | `mentoring.html` | Research mentoring: students supervised and their projects |
@@ -33,7 +38,7 @@ The site content and navigation also work without JavaScript.
 | `kk/` | Kazakh version of the same six pages (қазақша нұсқасы) — the EN \| ҚАЗ switch in the top bar jumps between the two versions of a page |
 | `css/style.css` | Theme colours, layouts, mobile navigation and print styles |
 | `css/fonts.css`, `assets/fonts/` | Fontsource variable fonts and their SIL Open Font Licences |
-| `js/site.js` | Theme preferences, responsive navigation and section links |
+| `js/site.js` | Theme preferences, responsive navigation, contact dialog and section links |
 | `js/wave.js` | Wave equation, pointer input and wireframe rendering for the page headers |
 | `assets/photo.jpg` | Profile photo |
 | `assets/favicon.svg` | Site wordmark symbol and browser-tab icon |

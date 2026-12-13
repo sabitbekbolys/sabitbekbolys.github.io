@@ -12,11 +12,10 @@ The name is also written Sabitbek Bolys or B. Sabitbek, and in Kazakh Болыс
 - PhD in Mathematics (2019), Al-Farabi Kazakh National University, supervised by Tynysbek Kalmenov and Michael Ruzhansky.
 - MSc in Aerospace Engineering (2016), Georgia Institute of Technology, Atlanta, USA.
 - BSc in Mechanics (2012), Al-Farabi Kazakh National University, Almaty.
-- Contact: sabitbek.bolys [at] ugent.be
 
 ## Pages
 
-- [About](https://sabitbekbolys.github.io/): biography, research interests, news and selected publications
+- [Home](https://sabitbekbolys.github.io/): biography, research interests, news and selected publications
 - [Publications](https://sabitbekbolys.github.io/publications.html): full list of journal articles and preprints, with DOI and arXiv links
 - [Teaching](https://sabitbekbolys.github.io/teaching.html) covers courses and curriculum development at Ghent University, Queen Mary University of London, Al-Farabi Kazakh National University and Satbayev University.
 - [Outreach](https://sabitbekbolys.github.io/outreach.html): interviews, newspaper articles and TV features on mathematics, science and AI, in English and Kazakh

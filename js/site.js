@@ -29,7 +29,55 @@
   window.addEventListener("storage", event => { if (!event.key || event.key === key) restore(); });
   window.addEventListener("pageshow", event => { if (event.persisted) restore(); });
 
+  // Keep the address out of the initial DOM and the crawler-facing files.
+  // Obfuscation reduces bulk harvesting on a static site, but isn't access control.
+  function showContact(event) {
+    if (!event.isTrusted) return;
+    const mailbox = atob("c2FiaXRiZWsuYm9seXM=");
+    const domain = atob("dWdlbnQuYmU=");
+    const dialog = document.createElement("dialog");
+    dialog.className = "contact-dialog";
+    dialog.setAttribute("aria-labelledby", "contact-title");
+    dialog.innerHTML = `
+      <form method="dialog">
+        <h2 id="contact-title">${kk ? "Байланыс" : "Contact"}</h2>
+        <button class="contact-close" aria-label="${kk ? "Жабу" : "Close"}" autofocus>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg>
+        </button>
+      </form>
+      <p>${kk ? "Гент университеті" : "Ghent University"}</p>
+      <p class="contact-parts" dir="ltr">${mailbox} <span>[at]</span> ${domain}</p>
+      <div class="contact-actions">
+        <button type="button" class="button primary">${kk ? "Хат жазу" : "Write email"}</button>
+        <button type="button" class="button" aria-live="polite">${kk ? "Көшіру" : "Copy address"}</button>
+      </div>`;
+    const [write, copy] = dialog.querySelectorAll(".contact-actions button");
+    write.addEventListener("click", e => {
+      if (e.isTrusted) window.location.href = "mailto:" + mailbox + "@" + domain;
+    });
+    copy.addEventListener("click", async e => {
+      if (!e.isTrusted) return;
+      try {
+        await navigator.clipboard.writeText(mailbox + "@" + domain);
+        copy.textContent = kk ? "Көшірілді" : "Copied";
+      } catch {
+        copy.textContent = kk ? "Қолмен көшіріңіз" : "Copy manually";
+      }
+    });
+    dialog.addEventListener("click", e => {
+      if (e.target === dialog) {
+        const r = dialog.getBoundingClientRect();
+        if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dialog.close();
+      }
+    });
+    dialog.addEventListener("close", () => dialog.remove(), {once: true});
+    document.body.append(dialog);
+    dialog.showModal();
+  }
+  window.addEventListener("pagehide", () => document.querySelector(".contact-dialog[open]")?.close());
+
   document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll("[data-contact]").forEach(button => button.addEventListener("click", showContact));
     const header = document.querySelector(".topbar");
     const nav = document.getElementById("site-nav");
     const icon = shape => '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">' + shape + '</svg>';
