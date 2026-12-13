@@ -3,18 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="only light">
-  <meta name="theme-color" content="#fdfdfc">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
+  <script src="js/site.js"></script>
   <title>CV — Bolys Sabitbek</title>
-  <meta name="description" content="Curriculum vitae of Bolys Sabitbek: positions at Ghent University and Queen Mary University of London; PhD in Mathematics (2019); MSc in Aerospace Engineering, Georgia Tech.">
+  <meta name="description" content="Academic CV of Bolys Sabitbek, Postdoctoral Fellow at Ghent University. Appointments, education, research funding, honours, invited talks and academic service.">
   <link rel="canonical" href="https://sabitbekbolys.github.io/cv.html">
   <link rel="alternate" hreflang="en" href="https://sabitbekbolys.github.io/cv.html">
   <link rel="alternate" hreflang="kk" href="https://sabitbekbolys.github.io/kk/cv.html">
   <link rel="alternate" hreflang="x-default" href="https://sabitbekbolys.github.io/cv.html">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/style.css">
   <!-- Structured data (schema.org) for search engines and AI tools -->
   <script type="application/ld+json">
@@ -51,10 +50,11 @@
   </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="index.html"><span class="brand-mark">&#8706;</span>Bolys Sabitbek</a>
+    <a class="brand" href="index.html"><img class="brand-mark" src="assets/favicon.svg" alt="" width="48" height="40">Bolys Sabitbek</a>
     <nav class="nav" id="site-nav" aria-label="Site navigation">
       <a href="index.html">About</a>
       <a href="publications.html">Publications</a>
@@ -72,119 +72,266 @@
 
 <section class="banner" aria-label="Page header">
   <canvas id="wave" data-variant="banner" aria-hidden="true"></canvas>
-  <div class="hero-content">
-    <p class="eyebrow">Curriculum vitae</p>
-    <h1>CV</h1>
+  <div class="wrap hero-content">
+    <p class="eyebrow">Bolys Sabitbek</p>
+    <h1>Curriculum vitae</h1>
   </div>
+  <div class="wave-controls"></div>
 </section>
 
-<main>
+<main id="main">
   <section class="section">
-    <div class="wrap">
+    <div class="wrap document">
+      <nav class="contents" aria-label="On this page">
+        <p>On this page</p>
+        <a href="#positions">Academic positions</a>
+        <a href="#education">Education &amp; academic title</a>
+        <a href="#funding">Research funding</a>
+        <a href="#awards">Honours</a>
+        <a href="#industry">Industry collaboration</a>
+        <a href="#talks">Invited talks</a>
+        <a href="#service">Academic service</a>
+        <a href="#links">Further information</a>
+      </nav>
+      <div class="entries">
+        <h2 class="sub-label" id="positions">Academic positions</h2>
+        <ul class="timeline">
+          <!-- ✏️ ADD NEW POSITION HERE
+               Copy one <li> … </li> block below and insert it here, newest first.
+               The paragraph inside .what is optional. Update kk/cv.html too. -->
+          <li>
+            <span class="when">Oct&nbsp;2025 – present</span>
+            <div class="what">
+              <strong>Postdoctoral Fellow</strong>
+              <span class="where"><a href="https://analysis-pde.org/">Ghent Analysis &amp; PDE Center</a>, Ghent University, Belgium</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">Jan&nbsp;2023 – Dec&nbsp;2025</span>
+            <div class="what">
+              <strong>Leading Research Fellow</strong>
+              <span class="where">Institute of Mathematics and Mathematical Modeling, Almaty, Kazakhstan</span>
+              <p>I held this appointment alongside my postdoctoral work and led the <a href="#funding">research project on nonlinear evolution equations</a>.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">Jul&nbsp;2022 – Jun&nbsp;2025</span>
+            <div class="what">
+              <strong>Postdoctoral Research Assistant</strong>
+              <span class="where">School of Mathematical Sciences, Queen Mary University of London, UK</span>
+              <p>EPSRC project with Claudia Garetto.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">Aug&nbsp;2020 – Jun&nbsp;2022</span>
+            <div class="what">
+              <strong>Postdoctoral Research Assistant</strong>
+              <span class="where">School of Mathematical Sciences, Queen Mary University of London, UK</span>
+              <p>EPSRC project with Michael Ruzhansky.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">Sep&nbsp;2019 – Jul&nbsp;2020</span>
+            <div class="what">
+              <strong>Postdoctoral Fellow</strong>
+              <span class="where">Faculty of Mechanics and Mathematics, Al-Farabi Kazakh National University, Kazakhstan</span>
+              <p>Fellowship funded by the university.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">Started 2010</span>
+            <div class="what">
+              <strong>Researcher, Department of Differential Equations</strong>
+              <span class="where">Institute of Mathematics and Mathematical Modeling, Almaty, Kazakhstan</span>
+            </div>
+          </li>
+        </ul>
 
-      <!-- To offer a downloadable PDF: put your CV at assets/cv.pdf and
-           remove the comment markers around the link below. -->
-      <!--
-      <p class="more-link"><a href="assets/cv.pdf">Download CV (PDF)</a></p>
-      -->
+        <h2 class="sub-label" id="education">Education &amp; academic title</h2>
+        <ul class="timeline">
+          <li>
+            <span class="when">2024</span>
+            <div class="what">
+              <strong>Associate Professor (Docent), national academic title</strong>
+              <span class="where">Quality Assurance Committee, Ministry of Science and Higher Education, Kazakhstan</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2016–2019</span>
+            <div class="what">
+              <strong>PhD in Mathematics</strong>
+              <span class="where">Al-Farabi Kazakh National University, Almaty, Kazakhstan</span>
+              <p>I defended my thesis, <em>Hardy–Sobolev type inequalities on homogeneous groups and applications</em>, in June 2019 under the supervision of Tynysbek Kalmenov and Michael Ruzhansky.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2014–2016</span>
+            <div class="what">
+              <strong>MSc in Aerospace Engineering</strong>
+              <span class="where">Georgia Institute of Technology, Atlanta, USA</span>
+              <p>Brian Gunter supervised my master’s project, <em>Orbit Design for a Phobos–Deimos Cycler Mission</em>.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2008–2012</span>
+            <div class="what">
+              <strong>BSc in Mechanics</strong>
+              <span class="where">Al-Farabi Kazakh National University, Almaty, Kazakhstan</span>
+            </div>
+          </li>
+        </ul>
 
-      <p class="sub-label" id="positions">Positions</p>
-      <ul class="timeline">
+        <h2 class="sub-label" id="funding">Research funding</h2>
+        <ul class="timeline">
+          <li>
+            <span class="when">2023–2025</span>
+            <div class="what">
+              <strong>Global Properties of Evolution Equations under Polynomial Nonlinearities</strong>
+              <span class="where">Principal Investigator · <a href="https://math.kz/project/globalynye-svoystva-evolyucionnyh-uravneniy-pri-polinomialynyh-nelineynostyah">Grant AP19676817</a> · KZT 85 million</span>
+              <p>Kazakhstan’s Ministry of Science and Higher Education funded the project at the Institute of Mathematics and Mathematical Modeling.</p>
+            </div>
+          </li>
+        </ul>
 
-        <!-- ───────────────────────────────────────────────────────────
-             ✏️  ADD NEW POSITION HERE
-             Copy the template below, paste it right after this comment
-             (newest first). The same template works for the Education
-             and Awards lists further down; the extra <p> … </p> line
-             is optional — delete it if not needed.
+        <h2 class="sub-label" id="awards">Honours &amp; scholarships</h2>
+        <ul class="timeline">
+          <!-- ✏️ ADD NEW AWARD HERE using the same structure as the entries below. -->
+          <li>
+            <span class="when">2025</span>
+            <div class="what">
+              <strong>Kanysh Satpayev 125th Anniversary Commemorative Award</strong>
+              <span class="where">National Academy of Sciences of the Republic of Kazakhstan</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2020</span>
+            <div class="what">
+              <strong>Best Young Scientist Award</strong>
+              <span class="where">Al-Farabi Kazakh National University, Almaty, Kazakhstan</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2018</span>
+            <div class="what">
+              <strong>Travel grant</strong>
+              <span class="where">6th Heidelberg Laureate Forum, Germany</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2014–2016</span>
+            <div class="what">
+              <strong>Presidential Bolashak Scholarship</strong>
+              <span class="where">Kazakhstan’s national scholarship for my master’s studies at Georgia Institute of Technology</span>
+            </div>
+          </li>
+        </ul>
 
-             <li>
-               <span class="when">2026 &ndash;</span>
-               <div class="what">
-                 <strong>Job Title</strong>
-                 <span class="where">Institute, University, Country</span>
-                 <p>Optional extra detail: grant, collaborators, topic.</p>
-               </div>
-             </li>
-             ─────────────────────────────────────────────────────────── -->
-        <li>
-          <span class="when">Present</span>
-          <div class="what">
-            <strong>Postdoctoral Researcher</strong>
-            <span class="where">Ghent Analysis &amp; PDE Center, Ghent University, Belgium</span>
-          </div>
-        </li>
-        <li>
-          <!-- Add exact years when convenient -->
-          <span class="when"></span>
-          <div class="what">
-            <strong>Postdoctoral Research Assistant</strong>
-            <span class="where">School of Mathematical Sciences, Queen Mary University of London, UK</span>
-            <p>EPSRC-funded position (grant EP/V005529/1), working with
-            Claudia Garetto and Michael Ruzhansky on hyperbolic equations
-            with multiplicities and singular coefficients.</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">2010 &ndash;</span>
-          <div class="what">
-            <strong>Researcher</strong>
-            <span class="where">Department of Differential Equations, Institute of
-            Mathematics and Mathematical Modeling, Almaty, Kazakhstan</span>
-          </div>
-        </li>
-      </ul>
+        <h2 class="sub-label" id="industry">Industry collaboration</h2>
+        <ul class="timeline">
+          <li>
+            <span class="when">Sep&nbsp;2026</span>
+            <div class="what">
+              <strong>Assessing the Wind Force on Terminal Containers</strong>
+              <span class="where">PSA Antwerp · <a href="https://be-maths-in.be/mfi26/problems/">Mathematics for Industry</a>, BE-MATHS-IN, Ghent</span>
+              <p>I modelled the forces and moments on single and stacked shipping containers to estimate the wind speeds at which they slide or topple. I co-authored the technical report.</p>
+            </div>
+          </li>
+        </ul>
 
-      <p class="sub-label" id="education">Education</p>
-      <ul class="timeline">
-        <li>
-          <span class="when">2016 &ndash; 2019</span>
-          <div class="what">
-            <strong>PhD in Mathematics</strong>
-            <span class="where">Al-Farabi Kazakh National University and the Institute
-            of Mathematics and Mathematical Modeling, Almaty, Kazakhstan</span>
-            <p>Defended June 2019. Advisors: Tynysbek Kalmenov and Michael Ruzhansky.</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">2014 &ndash; 2016</span>
-          <div class="what">
-            <strong>MSc in Aerospace Engineering</strong>
-            <span class="where">Georgia Institute of Technology, Atlanta, USA</span>
-          </div>
-        </li>
-        <li>
-          <span class="when">2008 &ndash; 2012</span>
-          <div class="what">
-            <strong>BSc in Mechanics</strong>
-            <span class="where">Al-Farabi Kazakh National University, Almaty, Kazakhstan</span>
-          </div>
-        </li>
-      </ul>
+        <h2 class="sub-label" id="talks">Selected invited talks</h2>
+        <ul class="timeline">
+          <li>
+            <span class="when">2026</span>
+            <div class="what">
+              <strong>Asymptotics and scattering for critically weakly hyperbolic and singular systems</strong>
+              <span class="where">Queen Mary University of London (July) · BeNeLux Mathematical Congress, University of Antwerp (April) · Tbilisi Analysis &amp; PDE Seminar (March, online)</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">Oct&nbsp;2023</span>
+            <div class="what">
+              <strong>Weakly hyperbolic systems with singular coefficients</strong>
+              <span class="where">London PDE Seminar</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">Aug&nbsp;2021</span>
+            <div class="what">
+              <strong>Global existence and blow-up of solutions to the nonlinear porous medium equation</strong>
+              <span class="where">13th International ISAAC Congress, Ghent University (online)</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">Feb&nbsp;2021</span>
+            <div class="what">
+              <strong>Hardy and Rellich inequalities with Bessel pairs</strong>
+              <span class="where">Analysis Seminar, Loughborough University</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">Nov&nbsp;2020</span>
+            <div class="what">
+              <strong>Geometric Hardy and Hardy–Sobolev inequalities on a stratified group</strong>
+              <span class="where">UK Network on Hyperbolic Equations and Related Topics (online)</span>
+            </div>
+          </li>
+        </ul>
 
-      <p class="sub-label" id="awards">Awards &amp; recognition</p>
-      <ul class="timeline">
+        <h2 class="sub-label" id="service">Selected academic service</h2>
+        <ul class="timeline">
+          <li>
+            <span class="when">Oct&nbsp;2026</span>
+            <div class="what">
+              <strong>PhD examiner</strong>
+              <span class="where">Ghent University, Belgium</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">Sep&nbsp;2026</span>
+            <div class="what">
+              <strong>Organising committee member</strong>
+              <span class="where"><a href="https://issai.nu.edu.kz/math-ai-conference/#organizing-committee">International Conference and Workshop on Mathematics and Artificial Intelligence</a>, Nazarbayev University</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">Jul&nbsp;2025</span>
+            <div class="what">
+              <strong>Local organising committee member</strong>
+              <span class="where">15th ISAAC Congress, Astana</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">Jun&nbsp;2025</span>
+            <div class="what">
+              <strong>Co-organiser of the Advances in Hyperbolic Problems workshop</strong>
+              <span class="where">Queen Mary University of London, UK</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2023–2025</span>
+            <div class="what">
+              <strong>Co-organiser of the Geometry and Analysis Group Seminar</strong>
+              <span class="where">Queen Mary University of London, UK</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">Nov&nbsp;2022</span>
+            <div class="what">
+              <strong>Organiser of the Noncommutative Analysis and PDEs workshop</strong>
+              <span class="where">London Mathematical Society, De Morgan House, London</span>
+            </div>
+          </li>
+        </ul>
 
-        <!-- ───────────────────────────────────────────────────────────
-             ✏️  ADD NEW AWARD HERE — copy the template from the
-             "ADD NEW POSITION" comment near the top of this page.
-             ─────────────────────────────────────────────────────────── -->
-        <li>
-          <span class="when">2018</span>
-          <div class="what">
-            <strong>Travel grant</strong>
-            <span class="where">6th Heidelberg Laureate Forum, Heidelberg, Germany</span>
-          </div>
-        </li>
-      </ul>
-
-      <p class="sub-label" id="links">More</p>
-      <ul class="plain-list">
-        <li><a href="https://www.mathgenealogy.org/id.php?id=249536">Mathematics Genealogy Project</a></li>
-        <li><a href="publications.html">Full list of publications</a></li>
-        <li><a href="teaching.html">Teaching and mentoring</a></li>
-      </ul>
-
+        <h2 class="sub-label" id="links">Further information</h2>
+        <ul class="plain-list">
+          <li><a href="publications.html">Full list of publications</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+          <li><a href="mentoring.html">Research supervision and mentoring</a></li>
+          <li><a href="outreach.html">Public outreach</a></li>
+          <li><a href="https://www.mathgenealogy.org/id.php?id=249536">Mathematics Genealogy Project</a></li>
+        </ul>
+      </div>
     </div>
   </section>
 </main>
@@ -194,7 +341,7 @@
     <div>
       <p class="footer-eq">&#9633;u = 0</p>
       <p>&copy; 2026 Bolys Sabitbek &middot; Ghent Analysis &amp; PDE Center, Ghent University</p>
-      <p class="email">sabitbek.bolys [at] ugent.be</p>
+      <p class="email"><a href="mailto:sabitbek.bolys@ugent.be">sabitbek.bolys@ugent.be</a></p>
       <p><a href="https://github.com/sabitbekbolys/sabitbekbolys.github.io">Source on GitHub</a></p>
     </div>
     <ul class="footer-links" aria-label="Academic profiles">

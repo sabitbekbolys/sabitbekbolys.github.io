@@ -18,7 +18,9 @@
   if (!ctx) return;
 
   var banner = canvas.dataset.variant === "banner";
-  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var paused = motion.matches, visible = true;
+  var clock = 0, lastFrame = 0, rafId = 0;
 
   /* ---------------- simulation state ---------------- */
 
@@ -70,6 +72,7 @@
   var W = 0, H = 0, dpr = 1;
   var px = new Float32Array(N * N);
   var py = new Float32Array(N * N);
+  var perspective = new Float32Array(N * N);
 
   var HEIGHT = banner ? 0.42 : 0.5;  // world height per unit of u
   var pointerX = 0, pointerY = 0;    // -1..1 parallax
@@ -101,6 +104,7 @@
         if (d < 0.2) d = 0.2;
         var s = f / d;
         var idx = i * N + j;
+        perspective[idx] = s;
         px[idx] = cxs + x1 * s;
         py[idx] = horizon + (camH - Z) * s;
       }
@@ -115,9 +119,12 @@
     var m = v && v.match(/(\d+)\D+(\d+)\D+(\d+)/);
     return m ? [+m[1], +m[2], +m[3]] : fallback;
   }
-  var NEAR = readRGB("--wave-near", [15, 125, 106]);
-  var FAR = readRGB("--wave-far", [90, 73, 201]);
-  var DEPTH_STYLE = "rgba(" + readRGB("--wave-depth", [60, 80, 120]).join(",") + ",0.08)";
+  var NEAR, FAR, DEPTH_STYLE;
+  function palette() {
+    NEAR = readRGB("--wave-near", [15, 125, 106]);
+    FAR = readRGB("--wave-far", [90, 73, 201]);
+    DEPTH_STYLE = "rgba(" + readRGB("--wave-depth", [60, 80, 120]).join(",") + ",0.08)";
+  }
 
   // near colour → far colour across depth
   function rowColor(k, alpha) {
@@ -163,34 +170,66 @@
     H = rect.height;
     canvas.width = Math.round(W * dpr);
     canvas.height = Math.round(H * dpr);
+    project(clock);
+    draw();
   }
 
   /* ---------------- pointer interaction ---------------- */
 
   var lastPX = -1, lastPY = -1, lastMove = 0, lastAuto = 0;
 
-  function nearestCell(x, y) {
-    var best = -1, bestD = 1e12;
-    for (var i = 0; i < N; i += 2) {
-      for (var j = 0; j < N; j += 2) {
-        var idx = i * N + j;
-        var dx = px[idx] - x, dy = py[idx] - y;
-        var d = dx * dx + dy * dy;
-        if (d < bestD) { bestD = d; best = idx; }
+  // Recover the point on the moving, projected mesh. Depth-correct
+  // interpolation lets a tap land between grid nodes. If several folds
+  // overlap, the one nearest the camera receives the disturbance.
+  function surfacePoint(x, y) {
+    var result = null, bestScale = 0, closest = 24 * 24;
+    function triangle(a, b, c) {
+      var bx = px[b]-px[a], by = py[b]-py[a];
+      var cx = px[c]-px[a], cy = py[c]-py[a];
+      var det = bx*cy - by*cx;
+      if (Math.abs(det) < 1e-8) return;
+      var dx = x-px[a], dy = y-py[a];
+      var v = (dx*cy - dy*cx)/det;
+      var w = (dy*bx - dx*by)/det;
+      if (v < 0 || w < 0 || v+w > 1) return;
+      var u = (1-v-w)*perspective[a];
+      v *= perspective[b];
+      w *= perspective[c];
+      var scale = u+v+w;
+      if (scale <= bestScale) return;
+      bestScale = scale;
+      result = {
+        row: (u*Math.floor(a/N) + v*Math.floor(b/N) + w*Math.floor(c/N))/scale,
+        col: (u*(a%N) + v*(b%N) + w*(c%N))/scale
+      };
+    }
+    for (var i = 0; i < N; i++) {
+      for (var j = 0; j < N; j++) {
+        var k = i*N+j;
+        if (!bestScale) {
+          var dx = x-px[k], dy = y-py[k], distance = dx*dx+dy*dy;
+          if (distance < closest) {
+            closest = distance;
+            result = { row:i, col:j };
+          }
+        }
+        if (j === N-1 || i === N-1) continue;
+        if (x < Math.min(px[k],px[k+1],px[k+N],px[k+N+1]) ||
+            x > Math.max(px[k],px[k+1],px[k+N],px[k+N+1])) continue;
+        triangle(k,k+1,k+N);
+        triangle(k+N+1,k+N,k+1);
       }
     }
-    if (bestD > 90 * 90) return -1;
-    return best;
+    return result;
   }
 
   function onPointerMove(e) {
+    if (paused || clock-lastMove < 16) return;
     var rect = canvas.getBoundingClientRect();
     var x = e.clientX - rect.left, y = e.clientY - rect.top;
     pointerX = (x / rect.width) * 2 - 1;
     pointerY = (y / rect.height) * 2 - 1;
-    if (reduceMotion) return;
-
-    var now = performance.now();
+    var now = clock;
     var speed = 1;
     if (lastPX >= 0) {
       var dt = Math.max(now - lastMove, 1);
@@ -198,19 +237,19 @@
     }
     lastPX = x; lastPY = y; lastMove = now;
 
-    var idx = nearestCell(x, y);
-    if (idx >= 0) {
-      drop((idx / N) | 0, idx % N, -0.28 * (0.4 + speed * 0.4), 2.2);
+    var point = surfacePoint(x, y);
+    if (point) {
+      drop(point.row, point.col, -0.28 * (0.4 + speed * 0.4), 2.2);
     }
   }
 
   function onPointerDown(e) {
-    if (reduceMotion) return;
+    if (paused || e.button !== 0) return;
     var rect = canvas.getBoundingClientRect();
-    var idx = nearestCell(e.clientX - rect.left, e.clientY - rect.top);
-    if (idx >= 0) {
-      drop((idx / N) | 0, idx % N, -1.4, 3.2);
-      lastMove = performance.now();
+    var point = surfacePoint(e.clientX - rect.left, e.clientY - rect.top);
+    if (point) {
+      drop(point.row, point.col, -1.4, 3.2);
+      lastMove = clock;
     }
   }
 
@@ -227,67 +266,68 @@
          2.6 + Math.random() * 1.8);
   }
 
-  var running = true, rafId = 0;
-
+  // Keep the live site's 60 Hz simulation speed across refresh rates.
+  var interval = 1000/60, remainder = 0;
   function frame(t) {
-    if (!running) return;
-    var now = performance.now();
-    // ambient rain, held back while the visitor is playing
-    if (now - lastMove > 2200 && now - lastAuto > 1400 + Math.random() * 1200) {
-      randomDrop();
-      lastAuto = now;
-    }
-    step();
-    project(t);
-    draw();
     rafId = requestAnimationFrame(frame);
-  }
-
-  function setRunning(on) {
-    if (on && !running) {
-      running = true;
-      rafId = requestAnimationFrame(frame);
-    } else if (!on && running) {
-      running = false;
-      cancelAnimationFrame(rafId);
+    remainder += Math.max(0, Math.min(t-lastFrame, 100));
+    lastFrame = t;
+    if (remainder < interval) return;
+    while (remainder >= interval) {
+      clock += interval;
+      remainder -= interval;
+      if (clock-lastMove > 2200 && clock-lastAuto > 1400 + Math.random()*1200) {
+        randomDrop();
+        lastAuto = clock;
+      }
+      step();
     }
+    project(clock);
+    draw();
   }
 
-  // pause when scrolled out of view or tab hidden
+  var kk = document.documentElement.lang === "kk";
+  var button = document.createElement("button");
+  button.className = "motion";
+  button.type = "button";
+  document.querySelector(".wave-controls").append(button);
+
+  function update() {
+    cancelAnimationFrame(rafId);
+    if (!paused && visible && !document.hidden) {
+      lastFrame = performance.now();
+      rafId = requestAnimationFrame(frame);
+    }
+    button.title = paused ? (kk ? "Толқынды ойнату" : "Play wave animation")
+                          : (kk ? "Толқынды тоқтату" : "Pause wave animation");
+    button.setAttribute("aria-label", button.title);
+    var path = paused ? "M6 3L21 12L6 21Z" : "M5 4h5v16H5zM14 4h5v16h-5z";
+    button.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="' + path + '"/></svg>';
+  }
+
+  button.addEventListener("click", function () { paused = !paused; update(); });
+  motion.addEventListener("change", function () { paused = motion.matches; update(); });
+  document.addEventListener("themechange", function () { palette(); draw(); });
+  document.addEventListener("visibilitychange", update);
   if ("IntersectionObserver" in window) {
     new IntersectionObserver(function (entries) {
-      setRunning(entries[0].isIntersecting && !document.hidden && !reduceMotion);
-    }, { threshold: 0 }).observe(canvas);
+      visible = entries[0].isIntersecting;
+      update();
+    }).observe(canvas);
   }
-  document.addEventListener("visibilitychange", function () {
-    if (!reduceMotion) setRunning(!document.hidden);
-  });
+  if ("ResizeObserver" in window) new ResizeObserver(resize).observe(canvas);
+  else window.addEventListener("resize", resize);
 
-  var resizeTimer = 0;
-  window.addEventListener("resize", function () {
-    clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(function () {
-      resize();
-      if (reduceMotion) { project(0); draw(); }
-    }, 120);
-  });
-
-  /* ---------------- boot ---------------- */
-
-  resize();
+  palette();
   randomDrop(-1.2);
   randomDrop(-0.8);
-
-  if (reduceMotion) {
-    // settle into a pleasant static surface, draw once
+  if (paused) {
+    // Settle into a static surface for visitors requesting reduced motion.
     for (var s = 0; s < 140; s++) {
       if (s === 60) randomDrop(-0.9);
       step();
     }
-    project(0);
-    draw();
-    running = false;
-  } else {
-    rafId = requestAnimationFrame(frame);
   }
+  resize();
+  update();
 })();

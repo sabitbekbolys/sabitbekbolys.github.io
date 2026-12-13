@@ -1,13 +1,15 @@
 # Bolys Sabitbek
 
-> Bolys Sabitbek is a mathematician working in the analysis of partial differential equations, currently a postdoctoral researcher at the Ghent Analysis & PDE Center, Ghent University, Belgium. His research covers hyperbolic equations and systems with multiplicities, PDEs with singular and rough coefficients, functional inequalities on stratified Lie groups, and global existence and blow-up of solutions to nonlinear PDEs.
+> Bolys Sabitbek is a mathematician working in the analysis of partial differential equations, currently a postdoctoral fellow at the Ghent Analysis & PDE Center, Ghent University, Belgium. His research covers hyperbolic equations and systems with multiplicities, PDEs with singular and rough coefficients, functional inequalities on stratified Lie groups, and global existence and blow-up of solutions to nonlinear PDEs.
 
 The name is also written Sabitbek Bolys or B. Sabitbek, and in Kazakh Болыс Сәбитбек. Official website: https://sabitbekbolys.github.io/ (Kazakh-language version: https://sabitbekbolys.github.io/kk/)
 
-- Current position: Postdoctoral Researcher, Ghent Analysis & PDE Center, Department of Mathematics: Analysis, Logic and Discrete Mathematics, Ghent University, Belgium.
-- Previous position: Postdoctoral Research Assistant, School of Mathematical Sciences, Queen Mary University of London, UK, funded by EPSRC grant EP/V005529/1, working with Claudia Garetto and Michael Ruzhansky.
-- Researcher, Department of Differential Equations, Institute of Mathematics and Mathematical Modeling, Almaty, Kazakhstan (since 2010).
-- PhD in Mathematics (2019), Al-Farabi Kazakh National University and the Institute of Mathematics and Mathematical Modeling, Almaty; advisors Tynysbek Kalmenov and Michael Ruzhansky.
+- Postdoctoral Fellow, Ghent Analysis & PDE Center, Ghent University, Belgium (October 2025 to present).
+- Leading Research Fellow, Institute of Mathematics and Mathematical Modeling, Kazakhstan (January 2023 to December 2025). Principal investigator on grant AP19676817.
+- Postdoctoral Research Assistant, Queen Mary University of London, UK. EPSRC projects with Claudia Garetto (July 2022 to June 2025) and Michael Ruzhansky (August 2020 to June 2022).
+- Postdoctoral Fellow, Al-Farabi Kazakh National University (September 2019 to July 2020).
+- Associate Professor (Docent), national academic title awarded in Kazakhstan in 2024.
+- PhD in Mathematics (2019), Al-Farabi Kazakh National University, supervised by Tynysbek Kalmenov and Michael Ruzhansky.
 - MSc in Aerospace Engineering (2016), Georgia Institute of Technology, Atlanta, USA.
 - BSc in Mechanics (2012), Al-Farabi Kazakh National University, Almaty.
 - Contact: sabitbek.bolys [at] ugent.be
@@ -16,10 +18,10 @@ The name is also written Sabitbek Bolys or B. Sabitbek, and in Kazakh Болыс
 
 - [About](https://sabitbekbolys.github.io/): biography, research interests, news and selected publications
 - [Publications](https://sabitbekbolys.github.io/publications.html): full list of journal articles and preprints, with DOI and arXiv links
-- [Teaching](https://sabitbekbolys.github.io/teaching.html): courses taught at Queen Mary University of London, Kazakh National University and Satbayev University, and master's students supervised
+- [Teaching](https://sabitbekbolys.github.io/teaching.html) covers courses and curriculum development at Ghent University, Queen Mary University of London, Al-Farabi Kazakh National University and Satbayev University.
 - [Outreach](https://sabitbekbolys.github.io/outreach.html): interviews, newspaper articles and TV features on mathematics, science and AI, in English and Kazakh
-- [Research mentoring](https://sabitbekbolys.github.io/mentoring.html): students supervised (high-school to PhD) and their projects; mentor at alem.ai Talent Lab (Astana Hub)
-- [CV](https://sabitbekbolys.github.io/cv.html): positions, education and awards
+- [Research mentoring](https://sabitbekbolys.github.io/mentoring.html): students supervised (high-school to PhD) and their projects, including alem AI Talent Lab (Astana Hub)
+- [Curriculum vitae](https://sabitbekbolys.github.io/cv.html) includes academic appointments, education, research funding, honours, industry work, invited talks and service.
 - [Қазақша нұсқасы / Kazakh version](https://sabitbekbolys.github.io/kk/): the same pages in Kazakh
 
 ## Research profiles
@@ -42,31 +44,32 @@ The name is also written Sabitbek Bolys or B. Sabitbek, and in Kazakh Болыс
 - [Asymptotics and scattering for critically weakly hyperbolic and singular systems](https://doi.org/10.1016/j.aim.2026.111212): B. Sabitbek, A. Shao. Advances in Mathematics, 503, 111212 (2026). arXiv:2506.11348.
 - On higher order hyperbolic Cauchy problems with variable multiplicities and (t, x)-dependent coefficients: C. Garetto, B. Sabitbek. Submitted (2025).
 - [C^∞ well-posedness of higher order hyperbolic pseudo-differential equations with multiplicities](https://doi.org/10.1007/s10440-025-00717-x): C. Garetto, B. Sabitbek. Acta Applicandae Mathematicae, 196, 4 (2025). arXiv:2405.04927.
-- [Hyperbolic systems with non-diagonalisable principal part and variable multiplicities, III: singular coefficients](https://doi.org/10.1007/s00208-023-02792-7): C. Garetto, B. Sabitbek. Mathematische Annalen (2024). arXiv:2305.12832.
+- [Hyperbolic systems with non-diagonalisable principal part and variable multiplicities, III: singular coefficients](https://doi.org/10.1007/s00208-023-02792-7): C. Garetto, B. Sabitbek. Mathematische Annalen, 390, 1583–1613 (2024). arXiv:2305.12832.
 
 ### Global existence and blow-up for nonlinear evolution equations
 
-- [Potential wells and thresholds for a strongly damped p-Laplacian wave equation](https://doi.org/10.3934/dcdss.2026106): B. Sabitbek. Discrete and Continuous Dynamical Systems – S (2026).
+- [Potential wells and thresholds for a strongly damped p-Laplacian wave equation](https://doi.org/10.3934/dcdss.2026106): B. Sabitbek. Discrete and Continuous Dynamical Systems – S, 29, 585–609 (2026).
 - [Global existence and blow-up of solutions to the double nonlinear porous medium equation](https://doi.org/10.3934/dcds.2023124): B. Sabitbek, B. Torebek. Discrete and Continuous Dynamical Systems, 44(3), 743–767 (2024). arXiv:2104.06896.
 - [Blow-up solutions of damped Klein–Gordon equation on the Heisenberg group](https://doi.org/10.1007/s40879-023-00654-9): M. Ruzhansky, B. Sabitbek. European Journal of Mathematics, 9, 61 (2023). arXiv:2205.02705.
-- [Global existence and nonexistence of solutions for semilinear wave equation with a new condition](https://doi.org/10.3934/dcds.2023023): B. Sabitbek. Discrete and Continuous Dynamical Systems (2023). arXiv:2111.11334.
-- [Global existence and blow-up of solutions to porous medium equation and pseudo-parabolic equation, I. Stratified groups](https://doi.org/10.1007/s00229-022-01390-2): M. Ruzhansky, B. Sabitbek, B. Torebek. Manuscripta Mathematica (2022). arXiv:2106.00406.
+- [Global existence and nonexistence of solutions for semilinear wave equation with a new condition](https://doi.org/10.3934/dcds.2023023): B. Sabitbek. Discrete and Continuous Dynamical Systems, 43, 2637–2657 (2023). arXiv:2111.11334.
+- [Global existence and blow-up of solutions to porous medium equation and pseudo-parabolic equation, I. Stratified groups](https://doi.org/10.1007/s00229-022-01390-2): M. Ruzhansky, B. Sabitbek, B. Torebek. Manuscripta Mathematica, 171, 377–395 (2023). arXiv:2106.00406.
 - [Blow-up theorems for p-sub-Laplacian heat operators on stratified groups](https://doi.org/10.1007/s11785-022-01235-6): G. Oralsyn, B. Sabitbek. Complex Analysis and Operator Theory, 16, 99 (2022).
 
 ### Hardy, Rellich and Sobolev inequalities on Lie groups
 
-- [Hardy and Rellich inequalities with Bessel pairs](https://doi.org/10.1017/s0013091524000051): M. Ruzhansky, B. Sabitbek. Proceedings of the Edinburgh Mathematical Society (2025). arXiv:2101.07008.
-- [Geometric Hardy inequalities on starshaped sets](https://doi.org/10.68381/jca28053): M. Ruzhansky, B. Sabitbek, D. Suragan. Journal of Convex Analysis, 28 (2021). arXiv:1902.03723.
+- [Hardy and Rellich inequalities with Bessel pairs](https://doi.org/10.1017/s0013091524000051): M. Ruzhansky, B. Sabitbek. Proceedings of the Edinburgh Mathematical Society, 68, 825–842 (2025). arXiv:2101.07008.
+- [Geometric Hardy inequalities on starshaped sets](https://doi.org/10.68381/jca28053): M. Ruzhansky, B. Sabitbek, D. Suragan. Journal of Convex Analysis, 28, 927–938 (2021). arXiv:1902.03723.
 - [Principal frequency of p-versions of sub-Laplacian for general vector fields](https://doi.org/10.4171/zaa/1674): M. Ruzhansky, B. Sabitbek, D. Suragan. Zeitschrift für Analysis und ihre Anwendungen, 40, no. 1, 97–109 (2021). arXiv:2008.05999.
 - [Geometric Hardy and Hardy–Sobolev inequalities on Heisenberg groups](https://doi.org/10.1142/s1664360720500162): M. Ruzhansky, B. Sabitbek, D. Suragan. Bulletin of Mathematical Sciences, 10, no. 3, 2050016 (2020). arXiv:1811.07181.
 - [Subelliptic geometric Hardy type inequalities on half-spaces and convex domains](https://doi.org/10.1007/s43034-020-00067-9): M. Ruzhansky, B. Sabitbek, D. Suragan. Annals of Functional Analysis, 11(4), 1042–1061 (2020). arXiv:1806.06226.
 - [Hardy and Rellich inequalities for anisotropic p-sub-Laplacians](https://doi.org/10.1007/s43037-019-00011-7): M. Ruzhansky, B. Sabitbek, D. Suragan. Banach Journal of Mathematical Analysis, 14, 380–398 (2020). arXiv:1803.09996.
 - [Weighted anisotropic Hardy and Rellich type inequalities for general vector fields](https://doi.org/10.1007/s00030-019-0559-5): M. Ruzhansky, B. Sabitbek, D. Suragan. NoDEA Nonlinear Differential Equations and Applications, 26, no. 2, 13 (2019). arXiv:1808.05532.
 - [Weighted L^p-Hardy and L^p-Rellich inequalities with boundary terms on stratified Lie groups](https://doi.org/10.1007/s13163-018-0268-3): M. Ruzhansky, B. Sabitbek, D. Suragan. Revista Matemática Complutense, 32, 19–35 (2019). arXiv:1707.06754.
-- [On Green functions for Dirichlet sub-Laplacians on a quaternion Heisenberg group](https://doi.org/10.1051/mmnp/2018042): B. Sabitbek, D. Suragan. Mathematical Modelling of Natural Phenomena, 39 (2018).
+- [On Green functions for Dirichlet sub-Laplacians on a quaternion Heisenberg group](https://doi.org/10.1051/mmnp/2018042): B. Sabitbek, D. Suragan. Mathematical Modelling of Natural Phenomena, 13, 39 (2018).
 - [Horizontal weighted Hardy–Rellich type inequality on stratified Lie groups](https://doi.org/10.1007/s11785-017-0650-z): B. Sabitbek, D. Suragan. Complex Analysis and Operator Theory, 12(6), 1469–1480 (2018).
 - On Hardy and Rellich type inequalities for the Grushin operator: T. Sh. Kalmenov, B. Sabitbek. Mathematical Journal, 18, no. 2(68), 133–142 (2018).
 - Hardy and Rellich type inequalities on the complex affine group: B. Sabitbek, D. Suragan. Eurasian Mathematical Journal, 8(2), 31–39 (2017).
+- A boundary condition of the volume potential for strongly elliptic differential equations: T. Sh. Kalmenov, B. Sabitbek. In Functional Analysis in Interdisciplinary Applications, Springer Proceedings in Mathematics & Statistics, 216, 235–244 (2017).
 - Embedding theorem of Sobolev type spaces on stratified Lie groups: B. Sabitbek. Mathematical Journal, 16, no. 3(61), 166–180 (2016).
 
 ### Aerospace engineering
@@ -79,6 +82,7 @@ The name is also written Sabitbek Bolys or B. Sabitbek, and in Kazakh Болыс
 - [Ғылым, технология және индустрия арасындағы чат GPT](https://zhasalash.kz/news/gilim-tehnologiya-zhane-industriya-arasindagi-chat-gpt-9d0ff6/): Jas Alash, Jun 2024, opinion column by Bolys Sabitbek, in Kazakh. English title: “ChatGPT between science, technology and industry”.
 - [Математиканы модельдеу маманы](https://egemen.kz/news/article353196-matematikany-modeldeu-mamany): Egemen Qazaqstan, Nov 2023, interview with Bolys Sabitbek, in Kazakh. English title: “A specialist in mathematical modelling”.
 - [Қанша Ленин, қанша Сталин келсе де бұл ғылымға әмірін жүргізе алмайды](https://zhasalash.kz/news/kansha-lenin-kansha-stalin-kelse-de-bul-gilimga-amrn-zhurgze-almaydi-a9da4f/): Jas Alash, Oct 2023, interview with Bolys Sabitbek, in Kazakh. English title: “However many Lenins and Stalins come, they cannot rule over this science”.
+- [Жасанды интеллект 167 жылдық "құпияны" шешкені рас па? Түсіндірейік](https://www.youtube.com/watch?v=Tjyu33Wn6A0): Azattyq TV — Did AI really solve a 167-year-old mystery? (in Kazakh).
 - [How Mathematics Shapes Decisions | Mirror Lab within Alem AI | Past & Future of Kazakhstan Science](https://www.youtube.com/watch?v=74OWLvqVGKs): Science Talk with Naz — podcast conversation (in English).
 - [Математика ғылым емес, ақиқатқа жету жолы — Болыс Сәбитбекпен сұхбат](https://www.youtube.com/watch?v=duFuWKEIFuM): Jas Alash — interview (in Kazakh): “Mathematics is not a science, it is a path to truth”.
 - [Бельгияда қазақ ғалымы жасанды интеллектті зерттеп жүр](https://www.youtube.com/watch?v=S-SW1tK35mw): 24KZ — television feature (in Kazakh): “A Kazakh scientist in Belgium researches artificial intelligence”.

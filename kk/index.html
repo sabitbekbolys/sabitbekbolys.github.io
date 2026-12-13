@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="only light">
-  <meta name="theme-color" content="#fdfdfc">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
+  <script src="../js/site.js"></script>
   <title>Болыс Сәбитбек — математик</title>
   <meta name="description" content="Болыс Сәбитбек — Гент университетіндегі Ghent Analysis &amp; PDE Center орталығының постдокторлық зерттеушісі. Еселіктері бар гиперболалық теңдеулер, сингулярлы коэффициенттер және стратификацияланған Ли топтарындағы функционалдық теңсіздіктер.">
   <link rel="canonical" href="https://sabitbekbolys.github.io/kk/">
@@ -12,9 +13,7 @@
   <link rel="alternate" hreflang="kk" href="https://sabitbekbolys.github.io/kk/">
   <link rel="alternate" hreflang="x-default" href="https://sabitbekbolys.github.io/">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="../css/fonts.css">
   <link rel="stylesheet" href="../css/style.css">
   <meta property="og:title" content="Болыс Сәбитбек — математик">
   <meta property="og:description" content="Гент университетіндегі Ghent Analysis &amp; PDE Center орталығының постдокторлық зерттеушісі. Дербес туындылы дифференциалдық теңдеулер.">
@@ -47,7 +46,7 @@
           "B. Sabitbek",
           "Болыс Сәбитбек"
         ],
-        "jobTitle": "Postdoctoral Researcher",
+        "jobTitle": "Postdoctoral Fellow",
         "description": "Mathematician working in the analysis of partial differential equations: hyperbolic equations and systems with multiplicities, PDEs with singular and rough coefficients, functional inequalities on stratified Lie groups, and global existence and blow-up of solutions to nonlinear PDEs.",
         "url": "https://sabitbekbolys.github.io/",
         "image": "https://sabitbekbolys.github.io/assets/photo.jpg",
@@ -118,16 +117,17 @@
   </script>
 </head>
 <body>
+<a class="skip" href="#main">Мазмұнға өту</a>
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="index.html"><span class="brand-mark">&#8706;</span>Болыс Сәбитбек</a>
+    <a class="brand" href="index.html"><img class="brand-mark" src="../assets/favicon.svg" alt="" width="48" height="40">Болыс Сәбитбек</a>
     <nav class="nav" id="site-nav" aria-label="Сайт мәзірі">
-      <a href="index.html" aria-current="page">Мен туралы</a>
-      <a href="publications.html">Еңбектер</a>
+      <a href="index.html" aria-current="page">Өзім жайлы</a>
+      <a href="publications.html">Ғылыми мақалалар</a>
       <a href="teaching.html">Оқыту</a>
-      <a href="mentoring.html">Жетекшілік</a>
-      <a href="outreach.html">Медиа</a>
+      <a href="mentoring.html">Тәлімгерлік</a>
+      <a href="outreach.html">Сұқбаттар</a>
       <a href="cv.html">CV</a>
     </nav>
     <nav class="lang" aria-label="Тіл / Language">
@@ -139,89 +139,78 @@
 
 <!-- ============================= Hero ============================= -->
 <section class="hero" aria-label="Кіріспе">
-  <canvas id="wave" aria-hidden="true"></canvas>
-  <div class="hero-content">
-    <p class="eyebrow">Ghent Analysis &amp; PDE Center · Гент университеті</p>
+  <canvas id="wave" aria-hidden="true" title="Толқын тудыру үшін бетті түртіңіз немесе меңзерді жылжытыңыз"></canvas>
+  <div class="wrap hero-content">
+    <p class="eyebrow">Математик</p>
     <h1>Болыс Сәбитбек</h1>
-    <p class="tagline">Дербес туындылы дифференциалдық теңдеулерді зерттейтін
-    математик: еселіктері бар гиперболалық жүйелер, сингулярлы коэффициенттер
-    және стратификацияланған Ли топтарындағы функционалдық теңсіздіктер.</p>
-    <p class="equation-note">
-      <span class="eq">u<sub>tt</sub> = c<sup>2</sup>&Delta;u</span>
-      <span>мәтіннің артындағы мембрана толқын теңдеуін нақты уақытта шешіп жатыр &mdash; курсорды үстінен жүргізіңіз немесе түртіп көріңіз</span>
-    </p>
+    <p class="role">Постдокторлық зерттеуші</p>
+    <p class="affiliation"><a href="https://analysis-pde.org/">Ghent Analysis &amp; PDE Center</a>, Гент университеті</p>
+    <div class="actions">
+      <a class="button primary" href="cv.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8m-8 4h6"/></svg>Түйіндеме</a>
+      <a class="button" href="mailto:sabitbek.bolys@ugent.be"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6.2a1.7 1.7 0 0 0 2 0L21 6"/></svg>Хат жазу</a>
+    </div>
   </div>
-  <span class="scroll-cue">Төмен</span>
+  <div class="wave-controls">
+    <span class="equation" title="Екіөлшемді толқын теңдеуі"><i>u</i><sub>tt</sub> = <i>c</i><sup>2</sup>(<i>u</i><sub>xx</sub> + <i>u</i><sub>yy</sub>)</span>
+  </div>
 </section>
 
-<main>
-
-  <!-- ============================ Мен туралы ============================ -->
+<main id="main">
   <section class="section" id="about">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="no">01</span>
-        <h2>Мен туралы</h2>
-      </div>
-      <div class="about-grid">
-        <div class="bio">
-          <p>Мен дербес туындылы дифференциалдық теңдеулерді талдаумен
-          айналысатын математикпін. Қазір Бельгиядағы Гент университетінің
-          <a href="https://analysis-pde.org/">Ghent Analysis &amp; PDE Center</a>
-          орталығында постдокторлық зерттеуші болып жұмыс істеймін.</p>
-
-          <p>Бұған дейін Лондондағы <strong>Queen Mary университетінің</strong>
-          Математикалық ғылымдар мектебінде EPSRC гранты (EP/V005529/1) аясында
-          постдокторлық ғылыми қызметкер болдым және Клаудия Гаретто мен
-          Михаил Ружанскиймен бірге жұмыс істедім. 2019 жылы Алматыдағы
-          әл-Фараби атындағы Қазақ ұлттық университеті мен Математика және
-          математикалық модельдеу институтында Тынысбек Кәлменов пен Михаил
-          Ружанскийдің жетекшілігімен математика бойынша PhD диссертациясын
-          қорғадым.</p>
-
-          <p>Математикалық талдауға ауыспас бұрын АҚШ-тағы
-          <strong>Джорджия технологиялық институтында</strong> аэроғарыш
-          инженериясы бойынша магистратураны бітірдім.</p>
-        </div>
-        <figure class="portrait-figure">
-          <img src="../assets/photo.jpg" alt="Болыс Сәбитбектің портреті" width="336" height="336">
-          <figcaption>Гент, Бельгия · sabitbek.bolys [at] ugent.be</figcaption>
-        </figure>
+    <div class="wrap about-grid">
+      <img class="portrait" src="../assets/photo.jpg" alt="Болыс Сәбитбектің портреті" width="640" height="639">
+      <div class="bio">
+        <h2>Өзім жайлы</h2>
+          <p>Мен дербес туындылы дифференциалдық теңдеулерді зерттеймін. Мені
+          әсіресе гиперболалық жүйелердің сипаттауыштары қиылысқанда немесе
+          коэффициенттері сингулярлы болғанда толқындардың қалай таралатыны
+          қызықтырады. Сондай-ақ Ли топтарындағы функционалдық теңсіздіктерді
+          және сызықтық емес теңдеулер шешімдерінің шекті уақытта қирауын зерттеймін.</p>
+          <p>Гентке келгенге дейін Лондондағы Queen Mary университетінде
+          Клаудия Гаретто және Михаил Ружанскиймен бірге жұмыс істедім.
+          2019 жылы әл-Фараби атындағы Қазақ ұлттық университетінде Тынысбек
+          Кәлменов пен Михаил Ружанскийдің жетекшілігімен математика бойынша
+          PhD диссертациясын қорғадым. Бұған дейін Джорджия технологиялық
+          институтында аэроғарыш инженериясы бойынша магистр дәрежесін алдым.</p>
+        <ul class="profiles" aria-label="Ғылыми профильдер">
+          <li><a href="https://scholar.google.com/citations?user=mEzFxvAAAAAJ">Google Scholar<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li>
+          <li><a href="https://orcid.org/0000-0002-4580-8084">ORCID<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li>
+          <li><a href="https://arxiv.org/a/sabitbek_b_1.html">arXiv<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li>
+          <li><a href="https://mathscinet.ams.org/mathscinet/MRAuthorID/1239340">MathSciNet<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <!-- ========================= Зерттеу ============================= -->
   <section class="section" id="research">
     <div class="wrap">
       <div class="section-head">
-        <span class="no">02</span>
         <h2>Зерттеу бағыттары</h2>
       </div>
       <div class="interest-grid">
         <div class="interest">
-          <span class="glyph">&#9633;</span>
-          <h3>Еселіктері бар гиперболалық теңдеулер</h3>
+          <span class="glyph" aria-hidden="true">&#9633;</span>
+          <h3><a href="publications.html#hyperbolic">Еселіктері бар гиперболалық теңдеулер</a></h3>
           <p>Сипаттауыштары бір-бірімен қиылысатын &mdash; классикалық
           гиперболалық теория жұмыс істемей қалатын &mdash; теңдеулер мен
           жүйелердің корректілігі.</p>
         </div>
         <div class="interest">
-          <span class="glyph">&#8706;</span>
-          <h3>Сингулярлы және тегіс емес коэффициенттер</h3>
+          <span class="glyph" aria-hidden="true">&#8706;</span>
+          <h3><a href="publications.html#hyperbolic">Сингулярлы және тегіс емес коэффициенттер</a></h3>
           <p>Коэффициенттері уақыт бойынша шексіздікке ұмтылатын немесе
           тегістігін жоғалтатын теңдеулер, олардың шешімдерінің асимптотикасы
           мен шашырауы.</p>
         </div>
         <div class="interest">
-          <span class="glyph">&#8711;</span>
-          <h3>Ли топтарындағы функционалдық теңсіздіктер</h3>
+          <span class="glyph" aria-hidden="true">&#8711;</span>
+          <h3><a href="publications.html#inequalities">Ли топтарындағы функционалдық теңсіздіктер</a></h3>
           <p>Стратификацияланған Ли топтарының субримандық геометриясындағы
           Харди, Реллих және Соболев типті теңсіздіктер.</p>
         </div>
         <div class="interest">
-          <span class="glyph">&lambda;</span>
-          <h3>Глобалды шешімділік және қирау</h3>
+          <span class="glyph" aria-hidden="true">&lambda;</span>
+          <h3><a href="publications.html#blow-up">Глобалды шешімділік және қирау</a></h3>
           <p>Сызықты емес эволюциялық теңдеулердің шешімдері қашан шексіз
           ұзақ өмір сүреді, ал қашан шекті уақытта &laquo;жарылып&raquo;
           кетеді?</p>
@@ -234,7 +223,6 @@
   <section class="section" id="news">
     <div class="wrap">
       <div class="section-head">
-        <span class="no">03</span>
         <h2>Жаңалықтар</h2>
       </div>
       <ul class="news">
@@ -242,6 +230,14 @@
         <!-- ✏️  ЖАҢАЛЫҚ ҚОСУ: төмендегі <li> … </li> блоктарының бірін
              көшіріп, тізімнің басына қойыңыз да, мәтінін өзгертіңіз
              (ең жаңасы бірінші). Ағылшынша нұсқасы — ../index.html. -->
+        <li>
+          <span class="when">2026</span>
+          <span class="what">Гент университетінде екінші жыл қатарынан күзгі семестрде <a href="teaching.html#lecturer">«Банах кеңістіктері және Банах алгебралары»</a> пәнінен дәріс оқыдым.</span>
+        </li>
+        <li>
+          <span class="when">2026</span>
+          <span class="what">Гентте өткен <a href="cv.html#industry">Mathematics for Industry</a> апталығында PSA Antwerp компаниясымен бірге қабаттап қойылған контейнерлер желдің қандай жылдамдығында сырғитынын немесе аударылатынын зерттедім.</span>
+        </li>
         <li>
           <span class="when">2026</span>
           <span class="what">Арик Шаомен бірге жазған &laquo;Asymptotics and
@@ -257,38 +253,42 @@
           <em>Discrete and Continuous Dynamical Systems&nbsp;&ndash;&nbsp;S</em>
           журналында жарияланды.</span>
         </li>
-        <li>
-          <span class="when">2025</span>
-          <span class="what">Клаудия Гареттомен бірге жазған
-          &laquo;<em>C</em><sup>&infin;</sup> well-posedness of higher order
-          hyperbolic pseudo-differential equations with multiplicities&raquo;
-          мақаламыз <em>Acta Applicandae Mathematicae</em> журналында
-          жарияланды.</span>
-        </li>
-        <li>
-          <span class="when">2025</span>
-          <span class="what">Михаил Ружанскиймен бірге жазған &laquo;Hardy and
-          Rellich inequalities with Bessel pairs&raquo; мақаламыз
-          <em>Proceedings of the Edinburgh Mathematical Society</em>
-          журналында жарияланды.</span>
-        </li>
-        <li>
-          <span class="when">2024</span>
-          <span class="what">Клаудия Гареттомен бірге жазған &laquo;Hyperbolic
-          systems with non-diagonalisable principal part and variable
-          multiplicities, III&raquo; мақаламыз <em>Mathematische Annalen</em>
-          журналында жарияланды.</span>
-        </li>
       </ul>
+      <details class="archive">
+        <summary>Бұрынғы жаңалықтар</summary>
+        <ul class="news">
+          <li>
+            <span class="when">2025</span>
+            <span class="what">Клаудия Гареттомен бірге жазған
+            &laquo;<em>C</em><sup>&infin;</sup> well-posedness of higher order
+            hyperbolic pseudo-differential equations with multiplicities&raquo;
+            мақаламыз <em>Acta Applicandae Mathematicae</em> журналында
+            жарияланды.</span>
+          </li>
+          <li>
+            <span class="when">2025</span>
+            <span class="what">Михаил Ружанскиймен бірге жазған &laquo;Hardy and
+            Rellich inequalities with Bessel pairs&raquo; мақаламыз
+            <em>Proceedings of the Edinburgh Mathematical Society</em>
+            журналында жарияланды.</span>
+          </li>
+          <li>
+            <span class="when">2024</span>
+            <span class="what">Клаудия Гареттомен бірге жазған &laquo;Hyperbolic
+            systems with non-diagonalisable principal part and variable
+            multiplicities, III&raquo; мақаламыз <em>Mathematische Annalen</em>
+            журналында жарияланды.</span>
+          </li>
+        </ul>
+      </details>
     </div>
   </section>
 
-  <!-- ===================== Таңдамалы еңбектер ======================= -->
+  <!-- ===================== Таңдамалы ғылыми мақалалар ======================= -->
   <section class="section" id="selected">
     <div class="wrap">
       <div class="section-head">
-        <span class="no">04</span>
-        <h2>Таңдамалы еңбектер</h2>
+        <h2>Таңдамалы ғылыми мақалалар</h2>
       </div>
       <!-- Бұл тізім ағылшынша ../index.html бетіндегі «Selected
            publications» тізімінен көшіріледі — өзгерісті сол жерге енгізіңіз. -->
@@ -313,7 +313,7 @@
           <div>
             <div class="pub-title">Hyperbolic systems with non-diagonalisable principal part and variable multiplicities, III: singular coefficients</div>
             <div class="pub-authors">C. Garetto, <strong>B. Sabitbek</strong></div>
-            <div class="pub-venue"><em>Mathematische Annalen</em> (2024)</div>
+            <div class="pub-venue"><em>Mathematische Annalen</em>, 390, 1583&ndash;1613 (2024)</div>
             <div class="pub-links"><a href="https://doi.org/10.1007/s00208-023-02792-7">DOI</a> <a href="https://arxiv.org/abs/2305.12832">arXiv:2305.12832</a></div>
           </div>
         </li>
@@ -321,7 +321,7 @@
           <div>
             <div class="pub-title">Hardy and Rellich inequalities with Bessel pairs</div>
             <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong></div>
-            <div class="pub-venue"><em>Proceedings of the Edinburgh Mathematical Society</em> (2025)</div>
+            <div class="pub-venue"><em>Proceedings of the Edinburgh Mathematical Society</em>, 68, 825&ndash;842 (2025)</div>
             <div class="pub-links"><a href="https://doi.org/10.1017/s0013091524000051">DOI</a> <a href="https://arxiv.org/abs/2101.07008">arXiv:2101.07008</a></div>
           </div>
         </li>
@@ -329,12 +329,12 @@
           <div>
             <div class="pub-title">Global existence and blow-up of solutions to porous medium equation and pseudo-parabolic equation, I. Stratified groups</div>
             <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, B. Torebek</div>
-            <div class="pub-venue"><em>Manuscripta Mathematica</em> (2022)</div>
+            <div class="pub-venue"><em>Manuscripta Mathematica</em>, 171, 377&ndash;395 (2023)</div>
             <div class="pub-links"><a href="https://doi.org/10.1007/s00229-022-01390-2">DOI</a> <a href="https://arxiv.org/abs/2106.00406">arXiv:2106.00406</a></div>
           </div>
         </li>
       </ol>
-      <p class="more-link"><a href="publications.html">Барлық еңбектер</a></p>
+      <p class="more-link"><a href="publications.html">Барлық ғылыми мақалалар</a></p>
     </div>
   </section>
 
@@ -348,7 +348,7 @@
       <p>&copy; 2026 Болыс Сәбитбек &middot; Ghent Analysis &amp; PDE Center,
       Математика бөлімі: талдау, логика және дискретті математика,
       Гент университеті</p>
-      <p class="email">sabitbek.bolys [at] ugent.be</p>
+      <p class="email"><a href="mailto:sabitbek.bolys@ugent.be">sabitbek.bolys@ugent.be</a></p>
       <p><a href="https://github.com/sabitbekbolys/sabitbekbolys.github.io">Сайттың бастапқы коды GitHub-та</a></p>
     </div>
     <ul class="footer-links" aria-label="Ғылыми профильдер">

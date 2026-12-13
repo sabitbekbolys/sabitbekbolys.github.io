@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="only light">
-  <meta name="theme-color" content="#fdfdfc">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
+  <script src="js/site.js"></script>
   <title>Outreach — Bolys Sabitbek</title>
   <meta name="description" content="Science outreach and media appearances by Bolys Sabitbek: podcast conversations, interviews, newspaper articles and television features on mathematics, science and AI.">
   <link rel="canonical" href="https://sabitbekbolys.github.io/outreach.html">
@@ -12,9 +13,7 @@
   <link rel="alternate" hreflang="kk" href="https://sabitbekbolys.github.io/kk/outreach.html">
   <link rel="alternate" hreflang="x-default" href="https://sabitbekbolys.github.io/outreach.html">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/style.css">
   <!-- Structured data (schema.org) for search engines and AI tools -->
   <script type="application/ld+json">
@@ -111,10 +110,11 @@
   </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="index.html"><span class="brand-mark">&#8706;</span>Bolys Sabitbek</a>
+    <a class="brand" href="index.html"><img class="brand-mark" src="assets/favicon.svg" alt="" width="48" height="40">Bolys Sabitbek</a>
     <nav class="nav" id="site-nav" aria-label="Site navigation">
       <a href="index.html">About</a>
       <a href="publications.html">Publications</a>
@@ -132,20 +132,19 @@
 
 <section class="banner" aria-label="Page header">
   <canvas id="wave" data-variant="banner" aria-hidden="true"></canvas>
-  <div class="hero-content">
-    <p class="eyebrow">Mathematics in public</p>
+  <div class="wrap hero-content">
+    <p class="eyebrow">Bolys Sabitbek</p>
     <h1>Outreach</h1>
   </div>
+  <div class="wave-controls"></div>
 </section>
 
-<main>
+<main id="main">
   <section class="section">
     <div class="wrap">
-      <p class="lede">Alongside research, I enjoy talking about mathematics and
-      science with a broader audience &mdash; in English and in Kazakh. Some
-      recent conversations, articles and media appearances:</p>
+      <p class="lede">I write and speak about mathematics and science in English and Kazakh.</p>
 
-      <p class="sub-label" id="media">Video</p>
+      <h2 class="sub-label" id="media">Video</h2>
 
       <ul class="videos">
 
@@ -169,6 +168,19 @@
                <div class="video-meta">Channel or programme name, and language</div>
              </li>
              ─────────────────────────────────────────────────────────── -->
+        <li>
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/Tjyu33Wn6A0"
+                    title="Жасанды интеллект 167 жылдық &quot;құпияны&quot; шешкені рас па? Түсіндірейік — Azattyq TV"
+                    lang="kk"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen></iframe>
+          </div>
+          <div class="video-title" lang="kk"><a href="https://www.youtube.com/watch?v=Tjyu33Wn6A0">Жасанды интеллект 167 жылдық &quot;құпияны&quot; шешкені рас па? Түсіндірейік</a></div>
+          <div class="video-meta">Azattyq TV &mdash; Did AI really solve a 167-year-old mystery? (in Kazakh)</div>
+        </li>
         <li>
           <div class="video-frame">
             <iframe src="https://www.youtube-nocookie.com/embed/74OWLvqVGKs"
@@ -207,7 +219,7 @@
         </li>
       </ul>
 
-      <p class="sub-label" id="press">In the press</p>
+      <h2 class="sub-label" id="press">In the press</h2>
       <ul class="timeline">
 
         <!-- ───────────────────────────────────────────────────────────
@@ -267,7 +279,7 @@
     <div>
       <p class="footer-eq">&#9633;u = 0</p>
       <p>&copy; 2026 Bolys Sabitbek &middot; Ghent Analysis &amp; PDE Center, Ghent University</p>
-      <p class="email">sabitbek.bolys [at] ugent.be</p>
+      <p class="email"><a href="mailto:sabitbek.bolys@ugent.be">sabitbek.bolys@ugent.be</a></p>
       <p><a href="https://github.com/sabitbekbolys/sabitbekbolys.github.io">Source on GitHub</a></p>
     </div>
     <ul class="footer-links" aria-label="Academic profiles">

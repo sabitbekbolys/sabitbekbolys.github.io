@@ -3,21 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="only light">
-  <meta name="theme-color" content="#fdfdfc">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
+  <script src="js/site.js"></script>
   <title>Bolys Sabitbek — Mathematician</title>
-  <meta name="description" content="Bolys Sabitbek is a postdoctoral researcher at the Ghent Analysis &amp; PDE Center, Ghent University, working on hyperbolic PDEs with multiplicities, singular coefficients, and functional inequalities on stratified Lie groups.">
+  <meta name="description" content="Bolys Sabitbek is a postdoctoral fellow at the Ghent Analysis &amp; PDE Center, Ghent University, working on hyperbolic PDEs with multiplicities, singular coefficients, and functional inequalities on stratified Lie groups.">
   <link rel="canonical" href="https://sabitbekbolys.github.io/">
   <link rel="alternate" hreflang="en" href="https://sabitbekbolys.github.io/">
   <link rel="alternate" hreflang="kk" href="https://sabitbekbolys.github.io/kk/">
   <link rel="alternate" hreflang="x-default" href="https://sabitbekbolys.github.io/">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/style.css">
   <meta property="og:title" content="Bolys Sabitbek — Mathematician">
-  <meta property="og:description" content="Postdoctoral researcher at the Ghent Analysis &amp; PDE Center, Ghent University. Analysis of partial differential equations.">
+  <meta property="og:description" content="Postdoctoral fellow at the Ghent Analysis &amp; PDE Center, Ghent University. Analysis of partial differential equations.">
   <meta property="og:image" content="https://sabitbekbolys.github.io/assets/photo.jpg">
   <meta property="og:url" content="https://sabitbekbolys.github.io/">
   <!-- Structured data (schema.org) for search engines and AI tools -->
@@ -46,7 +45,7 @@
           "B. Sabitbek",
           "Болыс Сәбитбек"
         ],
-        "jobTitle": "Postdoctoral Researcher",
+        "jobTitle": "Postdoctoral Fellow",
         "description": "Mathematician working in the analysis of partial differential equations: hyperbolic equations and systems with multiplicities, PDEs with singular and rough coefficients, functional inequalities on stratified Lie groups, and global existence and blow-up of solutions to nonlinear PDEs.",
         "url": "https://sabitbekbolys.github.io/",
         "image": "https://sabitbekbolys.github.io/assets/photo.jpg",
@@ -117,10 +116,11 @@
   </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="index.html"><span class="brand-mark">&#8706;</span>Bolys Sabitbek</a>
+    <a class="brand" href="index.html"><img class="brand-mark" src="assets/favicon.svg" alt="" width="48" height="40">Bolys Sabitbek</a>
     <nav class="nav" id="site-nav" aria-label="Site navigation">
       <a href="index.html" aria-current="page">About</a>
       <a href="publications.html">Publications</a>
@@ -138,87 +138,76 @@
 
 <!-- ============================= Hero ============================= -->
 <section class="hero" aria-label="Introduction">
-  <canvas id="wave" aria-hidden="true"></canvas>
-  <div class="hero-content">
-    <p class="eyebrow">Ghent Analysis &amp; PDE Center · Ghent University</p>
+  <canvas id="wave" aria-hidden="true" title="Move the pointer over the surface or tap to create waves"></canvas>
+  <div class="wrap hero-content">
+    <p class="eyebrow">Mathematician</p>
     <h1>Bolys Sabitbek</h1>
-    <p class="tagline">Mathematician working in the analysis of partial
-    differential equations — hyperbolic systems with multiplicities, singular
-    coefficients, and functional inequalities on stratified Lie groups.</p>
-    <p class="equation-note">
-      <span class="eq">u<sub>tt</sub> = c<sup>2</sup>&Delta;u</span>
-      <span>the surface behind this text is solving the wave equation live &mdash; move your cursor across it, or tap it</span>
-    </p>
+    <p class="role">Postdoctoral Fellow</p>
+    <p class="affiliation"><a href="https://analysis-pde.org/">Ghent Analysis &amp; PDE Center</a>, Ghent University</p>
+    <div class="actions">
+      <a class="button primary" href="cv.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8m-8 4h6"/></svg>Curriculum vitae</a>
+      <a class="button" href="mailto:sabitbek.bolys@ugent.be"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6.2a1.7 1.7 0 0 0 2 0L21 6"/></svg>Email me</a>
+    </div>
   </div>
-  <span class="scroll-cue">Scroll</span>
+  <div class="wave-controls">
+    <span class="equation" title="Two-dimensional wave equation"><i>u</i><sub>tt</sub> = <i>c</i><sup>2</sup>(<i>u</i><sub>xx</sub> + <i>u</i><sub>yy</sub>)</span>
+  </div>
 </section>
 
-<main>
-
-  <!-- ============================= About ============================= -->
+<main id="main">
   <section class="section" id="about">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="no">01</span>
-        <h2>About</h2>
-      </div>
-      <div class="about-grid">
-        <div class="bio">
-          <p>I am a mathematician working in the analysis of partial differential
-          equations, currently a postdoctoral researcher at the
-          <a href="https://analysis-pde.org/">Ghent Analysis &amp; PDE Center</a>,
-          Ghent University, Belgium.</p>
-
-          <p>Previously I was a postdoctoral research assistant at the School of
-          Mathematical Sciences, <strong>Queen Mary University of London</strong>,
-          supported by the EPSRC grant EP/V005529/1, where I worked with
-          Claudia Garetto and Michael Ruzhansky. I received my PhD in
-          Mathematics in 2019 from Al-Farabi Kazakh National University and the
-          Institute of Mathematics and Mathematical Modeling in Almaty, under
-          the supervision of Tynysbek Kalmenov and Michael Ruzhansky.</p>
-
-          <p>Before turning to analysis, I completed an MSc in Aerospace
-          Engineering at the <strong>Georgia Institute of Technology</strong>.</p>
-        </div>
-        <figure class="portrait-figure">
-          <img src="assets/photo.jpg" alt="Portrait of Bolys Sabitbek" width="336" height="336">
-          <figcaption>Ghent, Belgium · sabitbek.bolys [at] ugent.be</figcaption>
-        </figure>
+    <div class="wrap about-grid">
+      <img class="portrait" src="assets/photo.jpg" alt="Portrait of Bolys Sabitbek" width="640" height="639">
+      <div class="bio">
+        <h2>About me</h2>
+          <p>I study partial differential equations. I’m particularly interested in how
+          waves propagate when the characteristics of a hyperbolic system meet or its
+          coefficients become singular. I also work on functional inequalities on Lie
+          groups and finite-time blow-up in nonlinear equations.</p>
+          <p>Before coming to Ghent, I worked with Claudia Garetto and Michael
+          Ruzhansky at Queen Mary University of London. I received my PhD in
+          Mathematics in 2019 from Al-Farabi Kazakh National University, supervised
+          by Tynysbek Kalmenov and Michael Ruzhansky. My earlier training was in
+          aerospace engineering at Georgia Tech.</p>
+        <ul class="profiles" aria-label="Academic profiles">
+          <li><a href="https://scholar.google.com/citations?user=mEzFxvAAAAAJ">Google Scholar<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li>
+          <li><a href="https://orcid.org/0000-0002-4580-8084">ORCID<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li>
+          <li><a href="https://arxiv.org/a/sabitbek_b_1.html">arXiv<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li>
+          <li><a href="https://mathscinet.ams.org/mathscinet/MRAuthorID/1239340">MathSciNet<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <!-- ========================= Research ============================= -->
   <section class="section" id="research">
     <div class="wrap">
       <div class="section-head">
-        <span class="no">02</span>
-        <h2>Research</h2>
+        <h2>Research interests</h2>
       </div>
       <div class="interest-grid">
         <div class="interest">
-          <span class="glyph">&#9633;</span>
-          <h3>Hyperbolic equations with multiplicities</h3>
+          <span class="glyph" aria-hidden="true">&#9633;</span>
+          <h3><a href="publications.html#hyperbolic">Hyperbolic equations with multiplicities</a></h3>
           <p>Well-posedness of equations and systems whose characteristics
           collide — where classical hyperbolic theory breaks down.</p>
         </div>
         <div class="interest">
-          <span class="glyph">&#8706;</span>
-          <h3>Singular &amp; rough coefficients</h3>
+          <span class="glyph" aria-hidden="true">&#8706;</span>
+          <h3><a href="publications.html#hyperbolic">Singular &amp; rough coefficients</a></h3>
           <p>PDEs whose coefficients blow up or lose regularity in time, and
           the asymptotics and scattering of their solutions.</p>
         </div>
         <div class="interest">
-          <span class="glyph">&#8711;</span>
-          <h3>Functional inequalities on Lie groups</h3>
+          <span class="glyph" aria-hidden="true">&#8711;</span>
+          <h3><a href="publications.html#inequalities">Functional inequalities on Lie groups</a></h3>
           <p>Hardy, Rellich and Sobolev-type inequalities in the
           sub-Riemannian geometry of stratified Lie groups.</p>
         </div>
         <div class="interest">
-          <span class="glyph">&lambda;</span>
-          <h3>Global existence &amp; blow-up</h3>
-          <p>When do solutions of nonlinear evolution equations live forever,
-          and when do they explode in finite time?</p>
+          <span class="glyph" aria-hidden="true">&lambda;</span>
+          <h3><a href="publications.html#blow-up">Global existence &amp; blow-up</a></h3>
+          <p>When do solutions to nonlinear evolution equations exist for all
+          time, and when do they blow up in finite time?</p>
         </div>
       </div>
     </div>
@@ -228,7 +217,6 @@
   <section class="section" id="news">
     <div class="wrap">
       <div class="section-head">
-        <span class="no">03</span>
         <h2>News</h2>
       </div>
       <ul class="news">
@@ -248,6 +236,14 @@
              ─────────────────────────────────────────────────────────── -->
         <li>
           <span class="when">2026</span>
+          <span class="what">I co-taught <a href="teaching.html#lecturer">Banach Spaces and Banach Algebras</a> at Ghent University for the second autumn running.</span>
+        </li>
+        <li>
+          <span class="when">2026</span>
+          <span class="what">At <a href="cv.html#industry">Mathematics for Industry</a> in Ghent, I worked with PSA Antwerp on the wind speeds at which stacks of shipping containers slide or topple.</span>
+        </li>
+        <li>
+          <span class="when">2026</span>
           <span class="what">&ldquo;Asymptotics and scattering for critically weakly hyperbolic
           and singular systems,&rdquo; with Arick Shao, published in
           <em>Advances in Mathematics</em>
@@ -259,25 +255,30 @@
           <em>p</em>-Laplacian wave equation&rdquo; published in
           <em>Discrete and Continuous Dynamical Systems&nbsp;&ndash;&nbsp;S</em>.</span>
         </li>
-        <li>
-          <span class="when">2025</span>
-          <span class="what">&ldquo;<em>C</em><sup>&infin;</sup> well-posedness of higher order hyperbolic
-          pseudo-differential equations with multiplicities,&rdquo; with Claudia
-          Garetto, published in <em>Acta Applicandae Mathematicae</em>.</span>
-        </li>
-        <li>
-          <span class="when">2025</span>
-          <span class="what">&ldquo;Hardy and Rellich inequalities with Bessel pairs,&rdquo; with Michael
-          Ruzhansky, published in the
-          <em>Proceedings of the Edinburgh Mathematical Society</em>.</span>
-        </li>
-        <li>
-          <span class="when">2024</span>
-          <span class="what">&ldquo;Hyperbolic systems with non-diagonalisable principal part and
-          variable multiplicities, III,&rdquo; with Claudia Garetto, published in
-          <em>Mathematische Annalen</em>.</span>
-        </li>
       </ul>
+      <details class="archive">
+        <summary>Earlier news</summary>
+        <ul class="news">
+          <li>
+            <span class="when">2025</span>
+            <span class="what">&ldquo;<em>C</em><sup>&infin;</sup> well-posedness of higher order hyperbolic
+            pseudo-differential equations with multiplicities,&rdquo; with Claudia
+            Garetto, published in <em>Acta Applicandae Mathematicae</em>.</span>
+          </li>
+          <li>
+            <span class="when">2025</span>
+            <span class="what">&ldquo;Hardy and Rellich inequalities with Bessel pairs,&rdquo; with Michael
+            Ruzhansky, published in the
+            <em>Proceedings of the Edinburgh Mathematical Society</em>.</span>
+          </li>
+          <li>
+            <span class="when">2024</span>
+            <span class="what">&ldquo;Hyperbolic systems with non-diagonalisable principal part and
+            variable multiplicities, III,&rdquo; with Claudia Garetto, published in
+            <em>Mathematische Annalen</em>.</span>
+          </li>
+        </ul>
+      </details>
     </div>
   </section>
 
@@ -285,7 +286,6 @@
   <section class="section" id="selected">
     <div class="wrap">
       <div class="section-head">
-        <span class="no">04</span>
         <h2>Selected publications</h2>
       </div>
       <ol class="pubs">
@@ -317,7 +317,7 @@
           <div>
             <div class="pub-title">Hyperbolic systems with non-diagonalisable principal part and variable multiplicities, III: singular coefficients</div>
             <div class="pub-authors">C. Garetto, <strong>B. Sabitbek</strong></div>
-            <div class="pub-venue"><em>Mathematische Annalen</em> (2024)</div>
+            <div class="pub-venue"><em>Mathematische Annalen</em>, 390, 1583&ndash;1613 (2024)</div>
             <div class="pub-links"><a href="https://doi.org/10.1007/s00208-023-02792-7">DOI</a> <a href="https://arxiv.org/abs/2305.12832">arXiv:2305.12832</a></div>
           </div>
         </li>
@@ -325,7 +325,7 @@
           <div>
             <div class="pub-title">Hardy and Rellich inequalities with Bessel pairs</div>
             <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong></div>
-            <div class="pub-venue"><em>Proceedings of the Edinburgh Mathematical Society</em> (2025)</div>
+            <div class="pub-venue"><em>Proceedings of the Edinburgh Mathematical Society</em>, 68, 825&ndash;842 (2025)</div>
             <div class="pub-links"><a href="https://doi.org/10.1017/s0013091524000051">DOI</a> <a href="https://arxiv.org/abs/2101.07008">arXiv:2101.07008</a></div>
           </div>
         </li>
@@ -333,7 +333,7 @@
           <div>
             <div class="pub-title">Global existence and blow-up of solutions to porous medium equation and pseudo-parabolic equation, I. Stratified groups</div>
             <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, B. Torebek</div>
-            <div class="pub-venue"><em>Manuscripta Mathematica</em> (2022)</div>
+            <div class="pub-venue"><em>Manuscripta Mathematica</em>, 171, 377&ndash;395 (2023)</div>
             <div class="pub-links"><a href="https://doi.org/10.1007/s00229-022-01390-2">DOI</a> <a href="https://arxiv.org/abs/2106.00406">arXiv:2106.00406</a></div>
           </div>
         </li>
@@ -352,7 +352,7 @@
       <p>&copy; 2026 Bolys Sabitbek &middot; Ghent Analysis &amp; PDE Center,
       Department of Mathematics: Analysis, Logic and Discrete Mathematics,
       Ghent University</p>
-      <p class="email">sabitbek.bolys [at] ugent.be</p>
+      <p class="email"><a href="mailto:sabitbek.bolys@ugent.be">sabitbek.bolys@ugent.be</a></p>
       <p><a href="https://github.com/sabitbekbolys/sabitbekbolys.github.io">Source on GitHub</a></p>
     </div>
     <ul class="footer-links" aria-label="Academic profiles">

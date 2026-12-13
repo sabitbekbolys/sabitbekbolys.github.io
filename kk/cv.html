@@ -3,18 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="only light">
-  <meta name="theme-color" content="#fdfdfc">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
+  <script src="../js/site.js"></script>
   <title>Түйіндеме — Болыс Сәбитбек</title>
-  <meta name="description" content="Болыс Сәбитбектің түйіндемесі: Гент университетіндегі және Лондондағы Queen Mary университетіндегі қызметі; математика бойынша PhD (2019); Джорджия технологиялық институтының аэроғарыш инженериясы магистрі.">
+  <meta name="description" content="Гент университетінің постдокторлық зерттеушісі Болыс Сәбитбектің түйіндемесі. Ғылыми қызметі, білімі, зерттеу гранттары, марапаттары мен баяндамалары.">
   <link rel="canonical" href="https://sabitbekbolys.github.io/kk/cv.html">
   <link rel="alternate" hreflang="en" href="https://sabitbekbolys.github.io/cv.html">
   <link rel="alternate" hreflang="kk" href="https://sabitbekbolys.github.io/kk/cv.html">
   <link rel="alternate" hreflang="x-default" href="https://sabitbekbolys.github.io/cv.html">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="../css/fonts.css">
   <link rel="stylesheet" href="../css/style.css">
   <!-- Structured data (schema.org) for search engines and AI tools -->
   <script type="application/ld+json">
@@ -51,16 +50,17 @@
   </script>
 </head>
 <body>
+<a class="skip" href="#main">Мазмұнға өту</a>
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="index.html"><span class="brand-mark">&#8706;</span>Болыс Сәбитбек</a>
+    <a class="brand" href="index.html"><img class="brand-mark" src="../assets/favicon.svg" alt="" width="48" height="40">Болыс Сәбитбек</a>
     <nav class="nav" id="site-nav" aria-label="Сайт мәзірі">
-      <a href="index.html">Мен туралы</a>
-      <a href="publications.html">Еңбектер</a>
+      <a href="index.html">Өзім жайлы</a>
+      <a href="publications.html">Ғылыми мақалалар</a>
       <a href="teaching.html">Оқыту</a>
-      <a href="mentoring.html">Жетекшілік</a>
-      <a href="outreach.html">Медиа</a>
+      <a href="mentoring.html">Тәлімгерлік</a>
+      <a href="outreach.html">Сұқбаттар</a>
       <a href="cv.html" aria-current="page">CV</a>
     </nav>
     <nav class="lang" aria-label="Тіл / Language">
@@ -72,105 +72,266 @@
 
 <section class="banner" aria-label="Бет тақырыбы">
   <canvas id="wave" data-variant="banner" aria-hidden="true"></canvas>
-  <div class="hero-content">
-    <p class="eyebrow">Curriculum vitae</p>
+  <div class="wrap hero-content">
+    <p class="eyebrow">Болыс Сәбитбек</p>
     <h1>Түйіндеме</h1>
   </div>
+  <div class="wave-controls"></div>
 </section>
 
-<main>
+<main id="main">
   <section class="section">
-    <div class="wrap">
+    <div class="wrap document">
+      <nav class="contents" aria-label="Осы бетте">
+        <p>Осы бетте</p>
+        <a href="#positions">Ғылыми қызметі</a>
+        <a href="#education">Білімі мен ғылыми атағы</a>
+        <a href="#funding">Зерттеу гранты</a>
+        <a href="#awards">Марапаттар</a>
+        <a href="#industry">Өндіріспен ынтымақтастық</a>
+        <a href="#talks">Баяндамалар</a>
+        <a href="#service">Ғылыми қызметтер</a>
+        <a href="#links">Қосымша мәліметтер</a>
+      </nav>
+      <div class="entries">
+        <h2 class="sub-label" id="positions">Ғылыми қызметі</h2>
+        <ul class="timeline">
+          <!-- ✏️ ЛАУАЗЫМ ҚОСУ
+               Төмендегі <li> … </li> блоктарының бірін тізімнің басына көшіріңіз.
+               Ағылшынша нұсқасын да жаңартыңыз (../cv.html). -->
+          <li>
+            <span class="when">2025&nbsp;ж. қазаннан бері</span>
+            <div class="what">
+              <strong>Постдокторлық зерттеуші</strong>
+              <span class="where"><a href="https://analysis-pde.org/">Ghent Analysis &amp; PDE Center</a>, Гент университеті, Бельгия</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2023&nbsp;ж. қаңтар – 2025&nbsp;ж. желтоқсан</span>
+            <div class="what">
+              <strong>Жетекші ғылыми қызметкер</strong>
+              <span class="where">Математика және математикалық модельдеу институты, Алматы, Қазақстан</span>
+              <p>Постдокторлық зерттеулеріммен қатар <a href="#funding">сызықтық емес эволюциялық теңдеулер жөніндегі жобаға</a> жетекшілік еттім.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2022&nbsp;ж. шілде – 2025&nbsp;ж. маусым</span>
+            <div class="what">
+              <strong>Постдокторлық ғылыми қызметкер</strong>
+              <span class="where">Математикалық ғылымдар мектебі, Лондондағы Queen Mary университеті, Ұлыбритания</span>
+              <p>Клаудия Гареттомен бірлескен EPSRC жобасы.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2020&nbsp;ж. тамыз – 2022&nbsp;ж. маусым</span>
+            <div class="what">
+              <strong>Постдокторлық ғылыми қызметкер</strong>
+              <span class="where">Математикалық ғылымдар мектебі, Лондондағы Queen Mary университеті, Ұлыбритания</span>
+              <p>Михаил Ружанскиймен бірлескен EPSRC жобасы.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2019&nbsp;ж. қыркүйек – 2020&nbsp;ж. шілде</span>
+            <div class="what">
+              <strong>Постдокторлық зерттеуші</strong>
+              <span class="where">Механика-математика факультеті, әл-Фараби атындағы Қазақ ұлттық университеті, Қазақстан</span>
+              <p>Зерттеуді университет қаржыландырды.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">Басталған жылы — 2010</span>
+            <div class="what">
+              <strong>Дифференциалдық теңдеулер бөлімінің ғылыми қызметкері</strong>
+              <span class="where">Математика және математикалық модельдеу институты, Алматы, Қазақстан</span>
+            </div>
+          </li>
+        </ul>
 
-      <!-- PDF түйіндеме ұсыну үшін: файлды assets/cv.pdf деп салып,
-           төмендегі сілтеменің түсініктеме белгілерін алып тастаңыз. -->
-      <!--
-      <p class="more-link"><a href="../assets/cv.pdf">Түйіндемені жүктеу (PDF)</a></p>
-      -->
+        <h2 class="sub-label" id="education">Білімі мен ғылыми атағы</h2>
+        <ul class="timeline">
+          <li>
+            <span class="when">2024</span>
+            <div class="what">
+              <strong>Қауымдастырылған профессор (доцент) ғылыми атағы</strong>
+              <span class="where">Қазақстан Республикасы Ғылым және жоғары білім министрлігінің Ғылым және жоғары білім саласындағы сапаны қамтамасыз ету комитеті</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2016–2019</span>
+            <div class="what">
+              <strong>Математика бойынша PhD</strong>
+              <span class="where">Әл-Фараби атындағы Қазақ ұлттық университеті, Алматы, Қазақстан</span>
+              <p>2019 жылғы маусымда Тынысбек Кәлменов пен Михаил Ружанскийдің жетекшілігімен «Біртекті топтардағы Харди–Соболев типті теңсіздіктер және олардың қолданылуы» тақырыбында диссертация қорғадым.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2014–2016</span>
+            <div class="what">
+              <strong>Аэроғарыш инженериясы магистрі</strong>
+              <span class="where">Джорджия технологиялық институты, Атланта, АҚШ</span>
+              <p>Брайан Гантердің жетекшілігімен Фобос пен Деймос арасында қатынайтын ғарыш аппаратының орбитасын жобаладым.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2008–2012</span>
+            <div class="what">
+              <strong>Механика бакалавры</strong>
+              <span class="where">Әл-Фараби атындағы Қазақ ұлттық университеті, Алматы, Қазақстан</span>
+            </div>
+          </li>
+        </ul>
 
-      <p class="sub-label" id="positions">Жұмыс тәжірибесі</p>
-      <ul class="timeline">
+        <h2 class="sub-label" id="funding">Зерттеу гранты</h2>
+        <ul class="timeline">
+          <li>
+            <span class="when">2023–2025</span>
+            <div class="what">
+              <strong>Көпмүшелік сызықтық емес мүшелері бар эволюциялық теңдеулердің глобалдық қасиеттері</strong>
+              <span class="where">Жоба жетекшісі · <a href="https://math.kz/project/globalynye-svoystva-evolyucionnyh-uravneniy-pri-polinomialynyh-nelineynostyah">AP19676817 гранты</a> · 85 млн теңге</span>
+              <p>Қазақстан Республикасының Ғылым және жоғары білім министрлігі қаржыландырған жоба Математика және математикалық модельдеу институтында орындалды.</p>
+            </div>
+          </li>
+        </ul>
 
-        <!-- ✏️  ЛАУАЗЫМ ҚОСУ: төмендегі <li> … </li> блоктарының бірін
-             көшіріп, тізімнің басына қойыңыз (ең жаңасы бірінші).
-             Ағылшынша нұсқасы — ../cv.html. -->
-        <li>
-          <span class="when">Қазір</span>
-          <div class="what">
-            <strong>Постдокторлық зерттеуші</strong>
-            <span class="where">Ghent Analysis &amp; PDE Center, Гент университеті, Бельгия</span>
-          </div>
-        </li>
-        <li>
-          <span class="when"></span>
-          <div class="what">
-            <strong>Постдокторлық ғылыми қызметкер</strong>
-            <span class="where">Математикалық ғылымдар мектебі, Лондондағы Queen
-            Mary университеті, Ұлыбритания</span>
-            <p>EPSRC қаржыландырған лауазым (EP/V005529/1 гранты): Клаудия
-            Гаретто және Михаил Ружанскиймен бірге еселіктері бар гиперболалық
-            теңдеулер мен сингулярлы коэффициенттер бойынша зерттеулер.</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">2010 &ndash;</span>
-          <div class="what">
-            <strong>Ғылыми қызметкер</strong>
-            <span class="where">Дифференциалдық теңдеулер бөлімі, Математика
-            және математикалық модельдеу институты, Алматы, Қазақстан</span>
-          </div>
-        </li>
-      </ul>
+        <h2 class="sub-label" id="awards">Марапаттар мен стипендиялар</h2>
+        <ul class="timeline">
+          <!-- ✏️ ЖАҢА МАРАПАТТЫ төмендегі үлгі бойынша қосыңыз. -->
+          <li>
+            <span class="when">2025</span>
+            <div class="what">
+              <strong>Қаныш Сәтбаевтың 125 жылдығына арналған мерейтойлық марапат</strong>
+              <span class="where">Қазақстан Республикасының Ұлттық ғылым академиясы</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2020</span>
+            <div class="what">
+              <strong>«Үздік жас ғалым» марапаты</strong>
+              <span class="where">Әл-Фараби атындағы Қазақ ұлттық университеті, Алматы, Қазақстан</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2018</span>
+            <div class="what">
+              <strong>Жол шығынына арналған грант</strong>
+              <span class="where">Гейдельберг лауреаттарының VI форумы, Германия</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2014–2016</span>
+            <div class="what">
+              <strong>«Болашақ» халықаралық президенттік стипендиясы</strong>
+              <span class="where">Джорджия технологиялық институтында магистратурада оқуға берілді</span>
+            </div>
+          </li>
+        </ul>
 
-      <p class="sub-label" id="education">Білімі</p>
-      <ul class="timeline">
-        <li>
-          <span class="when">2016 &ndash; 2019</span>
-          <div class="what">
-            <strong>Математика бойынша PhD</strong>
-            <span class="where">Әл-Фараби атындағы Қазақ ұлттық университеті
-            және Математика және математикалық модельдеу институты, Алматы,
-            Қазақстан</span>
-            <p>Диссертацияны 2019 жылдың маусымында қорғадым. Ғылыми
-            жетекшілерім: Тынысбек Кәлменов және Михаил Ружанский.</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">2014 &ndash; 2016</span>
-          <div class="what">
-            <strong>Аэроғарыш инженериясы магистрі</strong>
-            <span class="where">Джорджия технологиялық институты, Атланта, АҚШ</span>
-          </div>
-        </li>
-        <li>
-          <span class="when">2008 &ndash; 2012</span>
-          <div class="what">
-            <strong>Механика бакалавры</strong>
-            <span class="where">Әл-Фараби атындағы Қазақ ұлттық университеті,
-            Алматы, Қазақстан</span>
-          </div>
-        </li>
-      </ul>
+        <h2 class="sub-label" id="industry">Өндіріспен ынтымақтастық</h2>
+        <ul class="timeline">
+          <li>
+            <span class="when">2026&nbsp;ж. қыркүйек</span>
+            <div class="what">
+              <strong>Терминалдағы контейнерлерге желдің әсерін бағалау</strong>
+              <span class="where">PSA Antwerp · <a href="https://be-maths-in.be/mfi26/problems/">Mathematics for Industry</a>, BE-MATHS-IN, Гент</span>
+              <p>Жеке және қабаттап қойылған контейнерлерге әсер ететін күштер мен күш моменттерін модельдеп, олардың желдің қандай жылдамдығында сырғитынын немесе аударылатынын есептедім. Техникалық есепті әзірлеуге қатыстым.</p>
+            </div>
+          </li>
+        </ul>
 
-      <p class="sub-label" id="awards">Марапаттар</p>
-      <ul class="timeline">
-        <li>
-          <span class="when">2018</span>
-          <div class="what">
-            <strong>Жол шығынына арналған грант</strong>
-            <span class="where">6-шы Гейдельберг лауреаттары форумы,
-            Гейдельберг, Германия</span>
-          </div>
-        </li>
-      </ul>
+        <h2 class="sub-label" id="talks">Шақырумен жасалған баяндамалар</h2>
+        <ul class="timeline">
+          <li>
+            <span class="when">2026</span>
+            <div class="what">
+              <strong>Критикалық әлсіз гиперболалық және сингулярлы жүйелердің асимптотикасы мен шашырауы</strong>
+              <span class="where">Лондондағы Queen Mary университеті (шілде) · BeNeLux математика конгресі, Антверпен университеті (сәуір) · Tbilisi Analysis &amp; PDE Seminar (наурыз, онлайн)</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2023&nbsp;ж. қазан</span>
+            <div class="what">
+              <strong>Сингулярлы коэффициенттері бар әлсіз гиперболалық жүйелер</strong>
+              <span class="where">London PDE Seminar</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2021&nbsp;ж. тамыз</span>
+            <div class="what">
+              <strong>Сызықтық емес кеуекті орта теңдеуі шешімдерінің глобалдық бар болуы және шекті уақытта қирауы</strong>
+              <span class="where">ISAAC XIII халықаралық конгресі, Гент университеті (онлайн)</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2021&nbsp;ж. ақпан</span>
+            <div class="what">
+              <strong>Бессель жұптары бар Харди және Реллих теңсіздіктері</strong>
+              <span class="where">Математикалық талдау семинары, Лафборо университеті</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2020&nbsp;ж. қараша</span>
+            <div class="what">
+              <strong>Стратификацияланған топтағы геометриялық Харди және Харди–Соболев теңсіздіктері</strong>
+              <span class="where">UK Network on Hyperbolic Equations and Related Topics (онлайн)</span>
+            </div>
+          </li>
+        </ul>
 
-      <p class="sub-label" id="links">Қосымша</p>
-      <ul class="plain-list">
-        <li><a href="https://www.mathgenealogy.org/id.php?id=249536">Mathematics Genealogy Project</a></li>
-        <li><a href="publications.html">Ғылыми еңбектердің толық тізімі</a></li>
-        <li><a href="teaching.html">Оқытушылық қызмет және ғылыми жетекшілік</a></li>
-      </ul>
+        <h2 class="sub-label" id="service">Ғылыми-ұйымдастырушылық қызметі</h2>
+        <ul class="timeline">
+          <li>
+            <span class="when">2026&nbsp;ж. қазан</span>
+            <div class="what">
+              <strong>Докторлық диссертацияның сарапшысы</strong>
+              <span class="where">Гент университеті, Бельгия</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2026&nbsp;ж. қыркүйек</span>
+            <div class="what">
+              <strong>Ұйымдастыру комитетінің мүшесі</strong>
+              <span class="where"><a href="https://issai.nu.edu.kz/math-ai-conference/#organizing-committee">Математика және жасанды интеллект жөніндегі халықаралық конференция мен семинар</a>, Назарбаев Университеті</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2025&nbsp;ж. шілде</span>
+            <div class="what">
+              <strong>Жергілікті ұйымдастыру комитетінің мүшесі</strong>
+              <span class="where">ISAAC XV конгресі, Астана</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2025&nbsp;ж. маусым</span>
+            <div class="what">
+              <strong>«Гиперболалық есептердегі жетістіктер» семинарын бірлесіп ұйымдастырушы</strong>
+              <span class="where">Лондондағы Queen Mary университеті, Ұлыбритания</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2023–2025</span>
+            <div class="what">
+              <strong>Геометрия және талдау тобының семинарын бірлесіп ұйымдастырушы</strong>
+              <span class="where">Лондондағы Queen Mary университеті, Ұлыбритания</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2022&nbsp;ж. қараша</span>
+            <div class="what">
+              <strong>«Коммутативті емес талдау және дербес туындылы дифференциалдық теңдеулер» семинарын ұйымдастырушы</strong>
+              <span class="where">Лондон математика қоғамы, De Morgan House, Лондон</span>
+            </div>
+          </li>
+        </ul>
 
+        <h2 class="sub-label" id="links">Қосымша мәліметтер</h2>
+        <ul class="plain-list">
+          <li><a href="publications.html">Ғылыми мақалалардың толық тізімі</a></li>
+          <li><a href="teaching.html">Оқытушылық қызмет</a></li>
+          <li><a href="mentoring.html">Тәлімгерлік</a></li>
+          <li><a href="outreach.html">Сұқбаттар</a></li>
+          <li><a href="https://www.mathgenealogy.org/id.php?id=249536">Mathematics Genealogy Project</a></li>
+        </ul>
+      </div>
     </div>
   </section>
 </main>
@@ -180,7 +341,7 @@
     <div>
       <p class="footer-eq">&#9633;u = 0</p>
       <p>&copy; 2026 Болыс Сәбитбек &middot; Ghent Analysis &amp; PDE Center, Гент университеті</p>
-      <p class="email">sabitbek.bolys [at] ugent.be</p>
+      <p class="email"><a href="mailto:sabitbek.bolys@ugent.be">sabitbek.bolys@ugent.be</a></p>
       <p><a href="https://github.com/sabitbekbolys/sabitbekbolys.github.io">Сайттың бастапқы коды GitHub-та</a></p>
     </div>
     <ul class="footer-links" aria-label="Ғылыми профильдер">

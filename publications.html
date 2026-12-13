@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="only light">
-  <meta name="theme-color" content="#fdfdfc">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
+  <script src="js/site.js"></script>
   <title>Publications — Bolys Sabitbek</title>
   <meta name="description" content="Publications and preprints of Bolys Sabitbek: hyperbolic equations with multiplicities, singular coefficients, functional inequalities on stratified Lie groups, global existence and blow-up.">
   <link rel="canonical" href="https://sabitbekbolys.github.io/publications.html">
@@ -12,9 +13,7 @@
   <link rel="alternate" hreflang="kk" href="https://sabitbekbolys.github.io/kk/publications.html">
   <link rel="alternate" hreflang="x-default" href="https://sabitbekbolys.github.io/publications.html">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/style.css">
   <!-- Structured data (schema.org) for search engines and AI tools -->
   <script type="application/ld+json">
@@ -333,7 +332,7 @@
           "@type": "Periodical",
           "name": "Manuscripta Mathematica"
         },
-        "datePublished": "2022",
+        "datePublished": "2023",
         "creativeWorkStatus": "Published",
         "url": "https://doi.org/10.1007/s00229-022-01390-2",
         "sameAs": [
@@ -781,6 +780,21 @@
       },
       {
         "@type": "ScholarlyArticle",
+        "name": "A boundary condition of the volume potential for strongly elliptic differential equations",
+        "author": [
+          {
+            "@type": "Person",
+            "name": "T. Sh. Kalmenov"
+          },
+          {
+            "@id": "https://sabitbekbolys.github.io/#person"
+          }
+        ],
+        "datePublished": "2017",
+        "creativeWorkStatus": "Published"
+      },
+      {
+        "@type": "ScholarlyArticle",
         "name": "Embedding theorem of Sobolev type spaces on stratified Lie groups",
         "author": [
           {
@@ -818,10 +832,11 @@
   </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="index.html"><span class="brand-mark">&#8706;</span>Bolys Sabitbek</a>
+    <a class="brand" href="index.html"><img class="brand-mark" src="assets/favicon.svg" alt="" width="48" height="40">Bolys Sabitbek</a>
     <nav class="nav" id="site-nav" aria-label="Site navigation">
       <a href="index.html">About</a>
       <a href="publications.html" aria-current="page">Publications</a>
@@ -839,264 +854,281 @@
 
 <section class="banner" aria-label="Page header">
   <canvas id="wave" data-variant="banner" aria-hidden="true"></canvas>
-  <div class="hero-content">
-    <p class="eyebrow">Research output</p>
+  <div class="wrap hero-content">
+    <p class="eyebrow">Bolys Sabitbek</p>
     <h1>Publications</h1>
   </div>
+  <div class="wave-controls"></div>
 </section>
 
-<main>
+<main id="main">
   <section class="section">
-    <div class="wrap">
-      <p class="lede">See also
-        <a href="https://scholar.google.com/citations?user=mEzFxvAAAAAJ">Google Scholar</a>,
-        <a href="https://arxiv.org/a/sabitbek_b_1.html">arXiv</a>, and
-        <a href="https://orcid.org/0000-0002-4580-8084">ORCID</a>.
-        Papers are grouped by topic, newest first within each group.</p>
+    <div class="wrap document">
+      <nav class="contents" aria-label="On this page">
+        <p>On this page</p>
+        <a href="#hyperbolic">Hyperbolic equations</a>
+        <a href="#blow-up">Nonlinear evolution</a>
+        <a href="#inequalities">Functional inequalities</a>
+        <a href="#aerospace">Aerospace engineering</a>
+      </nav>
+      <div class="entries">
+        <p class="lede">See also
+          <a href="https://scholar.google.com/citations?user=mEzFxvAAAAAJ">Google Scholar</a>,
+          <a href="https://arxiv.org/a/sabitbek_b_1.html">arXiv</a>, and
+          <a href="https://orcid.org/0000-0002-4580-8084">ORCID</a>.
+          Papers are grouped by topic, newest first within each group.</p>
 
-      <!-- ═══════════════════════════════════════════════════════════════
-           ✏️  HOW TO EDIT THIS PAGE
-           ═══════════════════════════════════════════════════════════════
-           Papers are grouped by topic. Every paper is one <li> … </li>
-           block; numbering (01, 02, …) is automatic and restarts in each
-           group. Search this file (Ctrl+F / Cmd+F) for ADD NEW PAPER.
+        <!-- ═══════════════════════════════════════════════════════════════
+             ✏️  HOW TO EDIT THIS PAGE
+             ═══════════════════════════════════════════════════════════════
+             Papers are grouped by topic. Every paper is one <li> … </li>
+             block; numbering (01, 02, …) is automatic and restarts in each
+             group. Search this file (Ctrl+F / Cmd+F) for ADD NEW PAPER.
 
-           Four rules:
-           1. Put a new paper FIRST in the group it belongs to.
-           2. Keep your name inside <strong> … </strong>.
-           3. Venue line: "Preprint (2026)" or "Submitted (2026)" for
-              preprints; once published, replace it with the journal:
-              <em>Journal Name</em>, volume, pages (year)
-           4. The pub-links line is optional — delete it if no link exists.
-           ═══════════════════════════════════════════════════════════════ -->
+             Four rules:
+             1. Put a new paper FIRST in the group it belongs to.
+             2. Keep your name inside <strong> … </strong>.
+             3. Venue line: "Preprint (2026)" or "Submitted (2026)" for
+                preprints; once published, replace it with the journal:
+                <em>Journal Name</em>, volume, pages (year)
+             4. The pub-links line is optional — delete it if no link exists.
+             ═══════════════════════════════════════════════════════════════ -->
 
-      <p class="sub-label" id="hyperbolic">Hyperbolic equations with multiplicities and singular coefficients</p>
-      <p class="group-intro">Well-posedness of equations and systems whose characteristics collide, and the asymptotics and scattering of their solutions.</p>
-      <ol class="pubs">
-        <!-- ───────────────────────────────────────────────────────────
-             ✏️  ADD NEW PAPER — copy this template into the right group,
-             right after that group's opening <ol class="pubs"> line:
+        <h2 class="sub-label" id="hyperbolic">Hyperbolic equations with multiplicities and singular coefficients</h2>
+        <p class="group-intro">Well-posedness of equations and systems whose characteristics collide, and the asymptotics and scattering of their solutions.</p>
+        <ol class="pubs">
+          <!-- ───────────────────────────────────────────────────────────
+               ✏️  ADD NEW PAPER — copy this template into the right group,
+               right after that group's opening <ol class="pubs"> line:
 
-             <li>
-               <div>
-                 <div class="pub-title">Title of the paper</div>
-                 <div class="pub-authors">C. Coauthor, <strong>B. Sabitbek</strong></div>
-                 <div class="pub-venue">Preprint (2026)</div>
-                 <div class="pub-links"><a href="https://doi.org/10.XXXX/XXXXX">DOI</a> <a href="https://arxiv.org/abs/XXXX.XXXXX">arXiv:XXXX.XXXXX</a></div>
-               </div>
-             </li>
-             ─────────────────────────────────────────────────────────── -->
-        <li>
-          <div>
-            <div class="pub-title">Hyperbolic systems with non-diagonalisable principal part and variable multiplicities, IV: time-dependent characteristics, representation of solutions and regularity</div>
-            <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong></div>
-            <div class="pub-venue">Preprint (2026)</div>
-            <div class="pub-links"><a href="https://arxiv.org/abs/2611.21585">arXiv:2611.21585</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Asymptotics and scattering for critically weakly hyperbolic and singular systems</div>
-            <div class="pub-authors"><strong>B. Sabitbek</strong>, A. Shao</div>
-            <div class="pub-venue"><em>Advances in Mathematics</em>, 503, 111212 (2026)</div>
-            <div class="pub-links"><a href="https://doi.org/10.1016/j.aim.2026.111212">DOI</a> <a href="https://arxiv.org/abs/2506.11348">arXiv:2506.11348</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">On higher order hyperbolic Cauchy problems with variable multiplicities and (<em>t</em>,&thinsp;<em>x</em>)-dependent coefficients</div>
-            <div class="pub-authors">C. Garetto, <strong>B. Sabitbek</strong></div>
-            <div class="pub-venue">Submitted (2025)</div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title"><em>C</em><sup>&infin;</sup> well-posedness of higher order hyperbolic pseudo-differential equations with multiplicities</div>
-            <div class="pub-authors">C. Garetto, <strong>B. Sabitbek</strong></div>
-            <div class="pub-venue"><em>Acta Applicandae Mathematicae</em>, 196, 4 (2025)</div>
-            <div class="pub-links"><a href="https://doi.org/10.1007/s10440-025-00717-x">DOI</a> <a href="https://arxiv.org/abs/2405.04927">arXiv:2405.04927</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Hyperbolic systems with non-diagonalisable principal part and variable multiplicities, III: singular coefficients</div>
-            <div class="pub-authors">C. Garetto, <strong>B. Sabitbek</strong></div>
-            <div class="pub-venue"><em>Mathematische Annalen</em> (2024)</div>
-            <div class="pub-links"><a href="https://doi.org/10.1007/s00208-023-02792-7">DOI</a> <a href="https://arxiv.org/abs/2305.12832">arXiv:2305.12832</a></div>
-          </div>
-        </li>
-      </ol>
+               <li>
+                 <div>
+                   <div class="pub-title">Title of the paper</div>
+                   <div class="pub-authors">C. Coauthor, <strong>B. Sabitbek</strong></div>
+                   <div class="pub-venue">Preprint (2026)</div>
+                   <div class="pub-links"><a href="https://doi.org/10.XXXX/XXXXX">DOI</a> <a href="https://arxiv.org/abs/XXXX.XXXXX">arXiv:XXXX.XXXXX</a></div>
+                 </div>
+               </li>
+               ─────────────────────────────────────────────────────────── -->
+          <li>
+            <div>
+              <div class="pub-title">Hyperbolic systems with non-diagonalisable principal part and variable multiplicities, IV: time-dependent characteristics, representation of solutions and regularity</div>
+              <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong></div>
+              <div class="pub-venue">Preprint (2026)</div>
+              <div class="pub-links"><a href="https://arxiv.org/abs/2611.21585">arXiv:2611.21585</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Asymptotics and scattering for critically weakly hyperbolic and singular systems</div>
+              <div class="pub-authors"><strong>B. Sabitbek</strong>, A. Shao</div>
+              <div class="pub-venue"><em>Advances in Mathematics</em>, 503, 111212 (2026)</div>
+              <div class="pub-links"><a href="https://doi.org/10.1016/j.aim.2026.111212">DOI</a> <a href="https://arxiv.org/abs/2506.11348">arXiv:2506.11348</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">On higher order hyperbolic Cauchy problems with variable multiplicities and (<em>t</em>,&thinsp;<em>x</em>)-dependent coefficients</div>
+              <div class="pub-authors">C. Garetto, <strong>B. Sabitbek</strong></div>
+              <div class="pub-venue">Submitted (2025)</div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title"><em>C</em><sup>&infin;</sup> well-posedness of higher order hyperbolic pseudo-differential equations with multiplicities</div>
+              <div class="pub-authors">C. Garetto, <strong>B. Sabitbek</strong></div>
+              <div class="pub-venue"><em>Acta Applicandae Mathematicae</em>, 196, 4 (2025)</div>
+              <div class="pub-links"><a href="https://doi.org/10.1007/s10440-025-00717-x">DOI</a> <a href="https://arxiv.org/abs/2405.04927">arXiv:2405.04927</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Hyperbolic systems with non-diagonalisable principal part and variable multiplicities, III: singular coefficients</div>
+              <div class="pub-authors">C. Garetto, <strong>B. Sabitbek</strong></div>
+              <div class="pub-venue"><em>Mathematische Annalen</em>, 390, 1583&ndash;1613 (2024)</div>
+              <div class="pub-links"><a href="https://doi.org/10.1007/s00208-023-02792-7">DOI</a> <a href="https://arxiv.org/abs/2305.12832">arXiv:2305.12832</a></div>
+            </div>
+          </li>
+        </ol>
 
-      <p class="sub-label" id="blow-up">Global existence and blow-up for nonlinear evolution equations</p>
-      <p class="group-intro">When solutions of nonlinear evolution equations exist for all time, and when they blow up in finite time.</p>
-      <ol class="pubs">
-        <li>
-          <div>
-            <div class="pub-title">Potential wells and thresholds for a strongly damped <em>p</em>-Laplacian wave equation</div>
-            <div class="pub-authors"><strong>B. Sabitbek</strong></div>
-            <div class="pub-venue"><em>Discrete and Continuous Dynamical Systems&nbsp;&ndash;&nbsp;S</em> (2026)</div>
-            <div class="pub-links"><a href="https://doi.org/10.3934/dcdss.2026106">DOI</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Global existence and blow-up of solutions to the double nonlinear porous medium equation</div>
-            <div class="pub-authors"><strong>B. Sabitbek</strong>, B. Torebek</div>
-            <div class="pub-venue"><em>Discrete and Continuous Dynamical Systems</em>, 44(3), 743&ndash;767 (2024)</div>
-            <div class="pub-links"><a href="https://doi.org/10.3934/dcds.2023124">DOI</a> <a href="https://arxiv.org/abs/2104.06896">arXiv:2104.06896</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Blow-up solutions of damped Klein&ndash;Gordon equation on the Heisenberg group</div>
-            <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong></div>
-            <div class="pub-venue"><em>European Journal of Mathematics</em>, 9, 61 (2023)</div>
-            <div class="pub-links"><a href="https://doi.org/10.1007/s40879-023-00654-9">DOI</a> <a href="https://arxiv.org/abs/2205.02705">arXiv:2205.02705</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Global existence and nonexistence of solutions for semilinear wave equation with a new condition</div>
-            <div class="pub-authors"><strong>B. Sabitbek</strong></div>
-            <div class="pub-venue"><em>Discrete and Continuous Dynamical Systems</em> (2023)</div>
-            <div class="pub-links"><a href="https://doi.org/10.3934/dcds.2023023">DOI</a> <a href="https://arxiv.org/abs/2111.11334">arXiv:2111.11334</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Global existence and blow-up of solutions to porous medium equation and pseudo-parabolic equation, I. Stratified groups</div>
-            <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, B. Torebek</div>
-            <div class="pub-venue"><em>Manuscripta Mathematica</em> (2022)</div>
-            <div class="pub-links"><a href="https://doi.org/10.1007/s00229-022-01390-2">DOI</a> <a href="https://arxiv.org/abs/2106.00406">arXiv:2106.00406</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Blow-up theorems for <em>p</em>-sub-Laplacian heat operators on stratified groups</div>
-            <div class="pub-authors">G. Oralsyn, <strong>B. Sabitbek</strong></div>
-            <div class="pub-venue"><em>Complex Analysis and Operator Theory</em>, 16, 99 (2022)</div>
-            <div class="pub-links"><a href="https://doi.org/10.1007/s11785-022-01235-6">DOI</a></div>
-          </div>
-        </li>
-      </ol>
+        <h2 class="sub-label" id="blow-up">Global existence and blow-up for nonlinear evolution equations</h2>
+        <p class="group-intro">When solutions of nonlinear evolution equations exist for all time, and when they blow up in finite time.</p>
+        <ol class="pubs">
+          <li>
+            <div>
+              <div class="pub-title">Potential wells and thresholds for a strongly damped <em>p</em>-Laplacian wave equation</div>
+              <div class="pub-authors"><strong>B. Sabitbek</strong></div>
+              <div class="pub-venue"><em>Discrete and Continuous Dynamical Systems&nbsp;&ndash;&nbsp;S</em>, 29, 585&ndash;609 (2026)</div>
+              <div class="pub-links"><a href="https://doi.org/10.3934/dcdss.2026106">DOI</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Global existence and blow-up of solutions to the double nonlinear porous medium equation</div>
+              <div class="pub-authors"><strong>B. Sabitbek</strong>, B. Torebek</div>
+              <div class="pub-venue"><em>Discrete and Continuous Dynamical Systems</em>, 44(3), 743&ndash;767 (2024)</div>
+              <div class="pub-links"><a href="https://doi.org/10.3934/dcds.2023124">DOI</a> <a href="https://arxiv.org/abs/2104.06896">arXiv:2104.06896</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Blow-up solutions of damped Klein&ndash;Gordon equation on the Heisenberg group</div>
+              <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong></div>
+              <div class="pub-venue"><em>European Journal of Mathematics</em>, 9, 61 (2023)</div>
+              <div class="pub-links"><a href="https://doi.org/10.1007/s40879-023-00654-9">DOI</a> <a href="https://arxiv.org/abs/2205.02705">arXiv:2205.02705</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Global existence and nonexistence of solutions for semilinear wave equation with a new condition</div>
+              <div class="pub-authors"><strong>B. Sabitbek</strong></div>
+              <div class="pub-venue"><em>Discrete and Continuous Dynamical Systems</em>, 43, 2637&ndash;2657 (2023)</div>
+              <div class="pub-links"><a href="https://doi.org/10.3934/dcds.2023023">DOI</a> <a href="https://arxiv.org/abs/2111.11334">arXiv:2111.11334</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Global existence and blow-up of solutions to porous medium equation and pseudo-parabolic equation, I. Stratified groups</div>
+              <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, B. Torebek</div>
+              <div class="pub-venue"><em>Manuscripta Mathematica</em>, 171, 377&ndash;395 (2023)</div>
+              <div class="pub-links"><a href="https://doi.org/10.1007/s00229-022-01390-2">DOI</a> <a href="https://arxiv.org/abs/2106.00406">arXiv:2106.00406</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Blow-up theorems for <em>p</em>-sub-Laplacian heat operators on stratified groups</div>
+              <div class="pub-authors">G. Oralsyn, <strong>B. Sabitbek</strong></div>
+              <div class="pub-venue"><em>Complex Analysis and Operator Theory</em>, 16, 99 (2022)</div>
+              <div class="pub-links"><a href="https://doi.org/10.1007/s11785-022-01235-6">DOI</a></div>
+            </div>
+          </li>
+        </ol>
 
-      <p class="sub-label" id="inequalities">Hardy, Rellich and Sobolev inequalities on Lie groups</p>
-      <p class="group-intro">Functional inequalities in the sub-Riemannian geometry of stratified Lie groups.</p>
-      <ol class="pubs">
-        <li>
-          <div>
-            <div class="pub-title">Hardy and Rellich inequalities with Bessel pairs</div>
-            <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong></div>
-            <div class="pub-venue"><em>Proceedings of the Edinburgh Mathematical Society</em> (2025)</div>
-            <div class="pub-links"><a href="https://doi.org/10.1017/s0013091524000051">DOI</a> <a href="https://arxiv.org/abs/2101.07008">arXiv:2101.07008</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Geometric Hardy inequalities on starshaped sets</div>
-            <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, D. Suragan</div>
-            <div class="pub-venue"><em>Journal of Convex Analysis</em>, 28 (2021)</div>
-            <div class="pub-links"><a href="https://doi.org/10.68381/jca28053">DOI</a> <a href="https://arxiv.org/abs/1902.03723">arXiv:1902.03723</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Principal frequency of <em>p</em>-versions of sub-Laplacian for general vector fields</div>
-            <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, D. Suragan</div>
-            <div class="pub-venue"><em>Zeitschrift f&uuml;r Analysis und ihre Anwendungen</em>, 40, no. 1, 97&ndash;109 (2021)</div>
-            <div class="pub-links"><a href="https://doi.org/10.4171/zaa/1674">DOI</a> <a href="https://arxiv.org/abs/2008.05999">arXiv:2008.05999</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Geometric Hardy and Hardy&ndash;Sobolev inequalities on Heisenberg groups</div>
-            <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, D. Suragan</div>
-            <div class="pub-venue"><em>Bulletin of Mathematical Sciences</em>, 10, no. 3, 2050016 (2020)</div>
-            <div class="pub-links"><a href="https://doi.org/10.1142/s1664360720500162">DOI</a> <a href="https://arxiv.org/abs/1811.07181">arXiv:1811.07181</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Subelliptic geometric Hardy type inequalities on half-spaces and convex domains</div>
-            <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, D. Suragan</div>
-            <div class="pub-venue"><em>Annals of Functional Analysis</em>, 11(4), 1042&ndash;1061 (2020)</div>
-            <div class="pub-links"><a href="https://doi.org/10.1007/s43034-020-00067-9">DOI</a> <a href="https://arxiv.org/abs/1806.06226">arXiv:1806.06226</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Hardy and Rellich inequalities for anisotropic <em>p</em>-sub-Laplacians</div>
-            <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, D. Suragan</div>
-            <div class="pub-venue"><em>Banach Journal of Mathematical Analysis</em>, 14, 380&ndash;398 (2020)</div>
-            <div class="pub-links"><a href="https://doi.org/10.1007/s43037-019-00011-7">DOI</a> <a href="https://arxiv.org/abs/1803.09996">arXiv:1803.09996</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Weighted anisotropic Hardy and Rellich type inequalities for general vector fields</div>
-            <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, D. Suragan</div>
-            <div class="pub-venue"><em>NoDEA Nonlinear Differential Equations and Applications</em>, 26, no. 2, 13 (2019)</div>
-            <div class="pub-links"><a href="https://doi.org/10.1007/s00030-019-0559-5">DOI</a> <a href="https://arxiv.org/abs/1808.05532">arXiv:1808.05532</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Weighted <em>L</em><sup><em>p</em></sup>-Hardy and <em>L</em><sup><em>p</em></sup>-Rellich inequalities with boundary terms on stratified Lie groups</div>
-            <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, D. Suragan</div>
-            <div class="pub-venue"><em>Revista Matem&aacute;tica Complutense</em>, 32, 19&ndash;35 (2019)</div>
-            <div class="pub-links"><a href="https://doi.org/10.1007/s13163-018-0268-3">DOI</a> <a href="https://arxiv.org/abs/1707.06754">arXiv:1707.06754</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">On Green functions for Dirichlet sub-Laplacians on a quaternion Heisenberg group</div>
-            <div class="pub-authors"><strong>B. Sabitbek</strong>, D. Suragan</div>
-            <div class="pub-venue"><em>Mathematical Modelling of Natural Phenomena</em>, 39 (2018)</div>
-            <div class="pub-links"><a href="https://doi.org/10.1051/mmnp/2018042">DOI</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Horizontal weighted Hardy&ndash;Rellich type inequality on stratified Lie groups</div>
-            <div class="pub-authors"><strong>B. Sabitbek</strong>, D. Suragan</div>
-            <div class="pub-venue"><em>Complex Analysis and Operator Theory</em>, 12(6), 1469&ndash;1480 (2018)</div>
-            <div class="pub-links"><a href="https://doi.org/10.1007/s11785-017-0650-z">DOI</a></div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">On Hardy and Rellich type inequalities for the Grushin operator</div>
-            <div class="pub-authors">T. Sh. Kalmenov, <strong>B. Sabitbek</strong></div>
-            <div class="pub-venue"><em>Mathematical Journal</em>, 18, no. 2(68), 133&ndash;142 (2018)</div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Hardy and Rellich type inequalities on the complex affine group</div>
-            <div class="pub-authors"><strong>B. Sabitbek</strong>, D. Suragan</div>
-            <div class="pub-venue"><em>Eurasian Mathematical Journal</em>, 8(2), 31&ndash;39 (2017)</div>
-          </div>
-        </li>
-        <li>
-          <div>
-            <div class="pub-title">Embedding theorem of Sobolev type spaces on stratified Lie groups</div>
-            <div class="pub-authors"><strong>B. Sabitbek</strong></div>
-            <div class="pub-venue"><em>Mathematical Journal</em>, 16, no. 3(61), 166&ndash;180 (2016)</div>
-          </div>
-        </li>
-      </ol>
+        <h2 class="sub-label" id="inequalities">Hardy, Rellich and Sobolev inequalities on Lie groups</h2>
+        <p class="group-intro">Functional inequalities in the sub-Riemannian geometry of stratified Lie groups.</p>
+        <ol class="pubs">
+          <li>
+            <div>
+              <div class="pub-title">Hardy and Rellich inequalities with Bessel pairs</div>
+              <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong></div>
+              <div class="pub-venue"><em>Proceedings of the Edinburgh Mathematical Society</em>, 68, 825&ndash;842 (2025)</div>
+              <div class="pub-links"><a href="https://doi.org/10.1017/s0013091524000051">DOI</a> <a href="https://arxiv.org/abs/2101.07008">arXiv:2101.07008</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Geometric Hardy inequalities on starshaped sets</div>
+              <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, D. Suragan</div>
+              <div class="pub-venue"><em>Journal of Convex Analysis</em>, 28, 927&ndash;938 (2021)</div>
+              <div class="pub-links"><a href="https://doi.org/10.68381/jca28053">DOI</a> <a href="https://arxiv.org/abs/1902.03723">arXiv:1902.03723</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Principal frequency of <em>p</em>-versions of sub-Laplacian for general vector fields</div>
+              <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, D. Suragan</div>
+              <div class="pub-venue"><em>Zeitschrift f&uuml;r Analysis und ihre Anwendungen</em>, 40, no. 1, 97&ndash;109 (2021)</div>
+              <div class="pub-links"><a href="https://doi.org/10.4171/zaa/1674">DOI</a> <a href="https://arxiv.org/abs/2008.05999">arXiv:2008.05999</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Geometric Hardy and Hardy&ndash;Sobolev inequalities on Heisenberg groups</div>
+              <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, D. Suragan</div>
+              <div class="pub-venue"><em>Bulletin of Mathematical Sciences</em>, 10, no. 3, 2050016 (2020)</div>
+              <div class="pub-links"><a href="https://doi.org/10.1142/s1664360720500162">DOI</a> <a href="https://arxiv.org/abs/1811.07181">arXiv:1811.07181</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Subelliptic geometric Hardy type inequalities on half-spaces and convex domains</div>
+              <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, D. Suragan</div>
+              <div class="pub-venue"><em>Annals of Functional Analysis</em>, 11(4), 1042&ndash;1061 (2020)</div>
+              <div class="pub-links"><a href="https://doi.org/10.1007/s43034-020-00067-9">DOI</a> <a href="https://arxiv.org/abs/1806.06226">arXiv:1806.06226</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Hardy and Rellich inequalities for anisotropic <em>p</em>-sub-Laplacians</div>
+              <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, D. Suragan</div>
+              <div class="pub-venue"><em>Banach Journal of Mathematical Analysis</em>, 14, 380&ndash;398 (2020)</div>
+              <div class="pub-links"><a href="https://doi.org/10.1007/s43037-019-00011-7">DOI</a> <a href="https://arxiv.org/abs/1803.09996">arXiv:1803.09996</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Weighted anisotropic Hardy and Rellich type inequalities for general vector fields</div>
+              <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, D. Suragan</div>
+              <div class="pub-venue"><em>NoDEA Nonlinear Differential Equations and Applications</em>, 26, no. 2, 13 (2019)</div>
+              <div class="pub-links"><a href="https://doi.org/10.1007/s00030-019-0559-5">DOI</a> <a href="https://arxiv.org/abs/1808.05532">arXiv:1808.05532</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Weighted <em>L</em><sup><em>p</em></sup>-Hardy and <em>L</em><sup><em>p</em></sup>-Rellich inequalities with boundary terms on stratified Lie groups</div>
+              <div class="pub-authors">M. Ruzhansky, <strong>B. Sabitbek</strong>, D. Suragan</div>
+              <div class="pub-venue"><em>Revista Matem&aacute;tica Complutense</em>, 32, 19&ndash;35 (2019)</div>
+              <div class="pub-links"><a href="https://doi.org/10.1007/s13163-018-0268-3">DOI</a> <a href="https://arxiv.org/abs/1707.06754">arXiv:1707.06754</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">On Green functions for Dirichlet sub-Laplacians on a quaternion Heisenberg group</div>
+              <div class="pub-authors"><strong>B. Sabitbek</strong>, D. Suragan</div>
+              <div class="pub-venue"><em>Mathematical Modelling of Natural Phenomena</em>, 13, 39 (2018)</div>
+              <div class="pub-links"><a href="https://doi.org/10.1051/mmnp/2018042">DOI</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Horizontal weighted Hardy&ndash;Rellich type inequality on stratified Lie groups</div>
+              <div class="pub-authors"><strong>B. Sabitbek</strong>, D. Suragan</div>
+              <div class="pub-venue"><em>Complex Analysis and Operator Theory</em>, 12(6), 1469&ndash;1480 (2018)</div>
+              <div class="pub-links"><a href="https://doi.org/10.1007/s11785-017-0650-z">DOI</a></div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">On Hardy and Rellich type inequalities for the Grushin operator</div>
+              <div class="pub-authors">T. Sh. Kalmenov, <strong>B. Sabitbek</strong></div>
+              <div class="pub-venue"><em>Mathematical Journal</em>, 18, no. 2(68), 133&ndash;142 (2018)</div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Hardy and Rellich type inequalities on the complex affine group</div>
+              <div class="pub-authors"><strong>B. Sabitbek</strong>, D. Suragan</div>
+              <div class="pub-venue"><em>Eurasian Mathematical Journal</em>, 8(2), 31&ndash;39 (2017)</div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">A boundary condition of the volume potential for strongly elliptic differential equations</div>
+              <div class="pub-authors">T. Sh. Kalmenov, <strong>B. Sabitbek</strong></div>
+              <div class="pub-venue">In <em>Functional Analysis in Interdisciplinary Applications</em>, Springer Proceedings in Mathematics &amp; Statistics, 216, 235&ndash;244 (2017)</div>
+            </div>
+          </li>
+          <li>
+            <div>
+              <div class="pub-title">Embedding theorem of Sobolev type spaces on stratified Lie groups</div>
+              <div class="pub-authors"><strong>B. Sabitbek</strong></div>
+              <div class="pub-venue"><em>Mathematical Journal</em>, 16, no. 3(61), 166&ndash;180 (2016)</div>
+            </div>
+          </li>
+        </ol>
 
-      <p class="sub-label" id="aerospace">Aerospace engineering</p>
-      <p class="group-intro">From my MSc at the Georgia Institute of Technology.</p>
-      <ol class="pubs">
-        <li>
-          <div>
-            <div class="pub-title">Orbit design for a Phobos&ndash;Deimos cycler mission</div>
-            <div class="pub-authors"><strong>B. Sabitbek</strong>, B. Gunter</div>
-            <div class="pub-venue"><em>Advances in the Astronautical Sciences</em> (2018)</div>
-          </div>
-        </li>
-      </ol>
+        <h2 class="sub-label" id="aerospace">Aerospace engineering</h2>
+        <p class="group-intro">From my MSc at the Georgia Institute of Technology.</p>
+        <ol class="pubs">
+          <li>
+            <div>
+              <div class="pub-title">Orbit design for a Phobos&ndash;Deimos cycler mission</div>
+              <div class="pub-authors"><strong>B. Sabitbek</strong>, B. Gunter</div>
+              <div class="pub-venue"><em>Advances in the Astronautical Sciences</em> (2018)</div>
+            </div>
+          </li>
+        </ol>
+      </div>
     </div>
   </section>
 </main>
@@ -1106,7 +1138,7 @@
     <div>
       <p class="footer-eq">&#9633;u = 0</p>
       <p>&copy; 2026 Bolys Sabitbek &middot; Ghent Analysis &amp; PDE Center, Ghent University</p>
-      <p class="email">sabitbek.bolys [at] ugent.be</p>
+      <p class="email"><a href="mailto:sabitbek.bolys@ugent.be">sabitbek.bolys@ugent.be</a></p>
       <p><a href="https://github.com/sabitbekbolys/sabitbekbolys.github.io">Source on GitHub</a></p>
     </div>
     <ul class="footer-links" aria-label="Academic profiles">

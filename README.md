@@ -1,21 +1,24 @@
 # Bolys Sabitbek — academic website
 
-Personal academic portfolio, built as a plain static site (HTML + CSS + one
-small vanilla JavaScript file, no build step, no dependencies). Served by
-**GitHub Pages** at <https://sabitbekbolys.github.io>.
+Personal academic portfolio for [Bolys Sabitbek](https://sabitbekbolys.github.io/).
+All pages are static HTML with CSS and vanilla JavaScript. No build step is required.
 
-The design is light and editorial — near-white paper background,
-journal-style serif typography (STIX Two Text, the typeface of math journals)
-— and the header of every page is a **live finite-difference simulation of the
-2-D wave equation** (`u_tt = c²Δu`, leapfrog scheme with Mur absorbing
-boundaries), drawn as a 3-D perspective wireframe in ink-like lines on a plain
-`<canvas>`. Moving the cursor across the surface (or tapping it) drops
-disturbances into the membrane. It respects `prefers-reduced-motion` (renders
-one static frame) and pauses when scrolled out of view.
+The site uses locally hosted STIX Two Text for headings and Inter for text
+and navigation. The sun, monitor and moon icons select Light, System and Dark.
+System is the default and follows the device as its appearance changes. A
+manual choice is stored in the browser and shared across both languages.
+On small screens, open the navigation menu to change the theme.
 
-The pages work without JavaScript too: if `js/wave.js` fails to load, the
-header simply shows a plain background — all text and navigation stay
-visible.
+The canvas draws a wireframe surface in perspective using the two-dimensional
+wave equation `u_tt = c² (u_xx + u_yy)`. Raindrops, pointer movement and taps
+all disturb the same grid. A tap is mapped to the visible surface, where
+the disturbance spreads in all directions. Perspective foreshortens the
+wavefronts in the distance. The finite-difference solver uses a fixed
+time step, light damping and first-order Mur absorbing edges.
+
+Visitors can pause and resume the animation. It starts still when the device
+requests reduced motion and stops rendering offscreen or in hidden tabs.
+The site content and navigation also work without JavaScript.
 
 ## Structure
 
@@ -23,15 +26,17 @@ visible.
 | --- | --- |
 | `index.html` | Hero + about, research interests, news, selected publications |
 | `publications.html` | Full list: preprints, journal articles, work in progress |
-| `teaching.html` | Lecturing and TA positions |
+| `teaching.html` | Courses, curriculum development and teaching assistantships |
 | `mentoring.html` | Research mentoring: students supervised and their projects |
 | `outreach.html` | Media appearances and interviews (YouTube embeds) |
-| `cv.html` | Positions, education, awards |
+| `cv.html` | Positions, education, research funding, honours, talks and service |
 | `kk/` | Kazakh version of the same six pages (қазақша нұсқасы) — the EN \| ҚАЗ switch in the top bar jumps between the two versions of a page |
-| `css/style.css` | All styling — colours and fonts in the `:root` variables at the top |
-| `js/wave.js` | The wave-equation simulation + 3-D renderer (hero and banner variants) |
+| `css/style.css` | Theme colours, layouts, mobile navigation and print styles |
+| `css/fonts.css`, `assets/fonts/` | Fontsource variable fonts and their SIL Open Font Licences |
+| `js/site.js` | Theme preferences, responsive navigation and section links |
+| `js/wave.js` | Wave equation, pointer input and wireframe rendering for the page headers |
 | `assets/photo.jpg` | Profile photo |
-| `assets/favicon.svg` | Browser-tab icon (∂ over a wave) |
+| `assets/favicon.svg` | Site wordmark symbol and browser-tab icon |
 | `robots.txt` | Tells search engines and AI crawlers (ChatGPT, Perplexity, Claude…) they are welcome, and where the sitemap is |
 | `sitemap.xml` | List of all twelve pages (English and Kazakh), submitted in Google Search Console and Bing Webmaster Tools — add a line here if you ever add a page |
 | `llms.txt` | Plain-text profile with the full publication and media lists, for AI agents |
@@ -44,8 +49,7 @@ Everything is plain HTML — edit directly on GitHub (open a file, click the
 pencil icon) or locally.
 
 **The fast way:** open the page you want to change and search (Ctrl+F /
-Cmd+F) for `✏️` or the word `ADD`. Every editable spot has a comment block
-with a copy-paste template right there:
+Cmd+F) for `✏️` or the word `ADD`. The comments provide editing guidance for each list.
 
 | You want to… | File | Search for |
 | --- | --- | --- |
@@ -63,16 +67,17 @@ In every list the newest entry goes first, numbering is automatic, and your
 name stays inside `<strong>…</strong>`.
 
 - **Change photo:** replace `assets/photo.jpg` (roughly square works best).
-- **Offer a PDF CV:** put the file at `assets/cv.pdf` and un-comment the
-  "Download CV" link near the top of `cv.html`.
-- **Colours / fonts:** the `:root` variables at the top of `css/style.css`.
-  The wave's line colours are the `--wave-near` / `--wave-far` /
-  `--wave-depth` variables there (written as `r, g, b`).
-- **Wave behaviour:** the constants at the top of `js/wave.js` — `K` (wave
-  speed), `DAMP` (energy loss), `HEIGHT` (relief), and the rain interval in
-  `frame()`.
-- The top bar and footer are repeated in each of the six HTML files — if you
-  change them (e.g. a new email), change them in all six.
+- **Update the CV** in `cv.html` and `kk/cv.html`. The homepage links to the
+  corresponding HTML page in each language.
+- **Update a course** in both versions of `teaching.html`. Student projects
+  are in the corresponding `mentoring.html` pages.
+- **Themes and typography** are defined in `css/style.css`. The `--wave-*`
+  colours are RGB triplets for the near, far and depth lines in each theme.
+- **Wave behaviour** is in `js/wave.js`. The `drop` function adds a local
+  displacement, `step` advances the simulation, and `project` sets the camera.
+  The `surfacePoint` function maps taps and pointer movement to the mesh.
+- The top bar and footer are repeated in all twelve pages, including `kk/`.
+  Edit both language versions when updating them.
 - **Kazakh version (`kk/`):** the paper lists on `kk/publications.html` and
   the "selected" list on `kk/index.html` are copied from the English pages
   (with status words such as "Submitted" translated), so add papers to the
@@ -93,8 +98,8 @@ name stays inside `<strong>…</strong>`.
 
 1. Open <https://github.com/sabitbekbolys/sabitbekbolys.github.io>.
 2. Click **Add file → Upload files**.
-3. In Finder, select **everything in this folder** — the five `.html` files,
-   `README.md`, and the `css`, `js` and `assets` folders — and drag it all
+3. In Finder, select **everything in this folder** — the six English pages,
+   `kk/`, `README.md`, `llms.txt`, and the `css`, `js` and `assets` folders — and drag it all
    into the upload box at once. GitHub keeps the folders, so files land in
    the right place and replace the old versions.
 4. Click **Commit changes**. The site updates within a few minutes; reload
@@ -104,17 +109,11 @@ Avoid copy-pasting file contents into GitHub's editor for whole files —
 special characters (—, ∂, Kazakh letters) can get garbled. Uploading the file
 itself is safer.
 
-Uploading never deletes old files. Files in the repository that the site does
-not use and that can be deleted (open the file on GitHub → `…` menu → Delete
-file): `style.css` and `styles.css` in the top level (the real stylesheet is
-`css/style.css`), `js/site.js`, `preview-desktop.png`, `preview-mobile.png`,
-and `assets/math-hero.png`.
-
 ## Preview locally
 
 Any static server works, e.g.:
 
 ```sh
-python3 -m http.server 4173
-# then open http://localhost:4173
+python3 -m http.server 4173 --bind 127.0.0.1
+# then open http://127.0.0.1:4173
 ```

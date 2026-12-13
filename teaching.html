@@ -3,18 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="only light">
-  <meta name="theme-color" content="#fdfdfc">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
+  <script src="js/site.js"></script>
   <title>Teaching — Bolys Sabitbek</title>
-  <meta name="description" content="Teaching and mentoring by Bolys Sabitbek: lecturing at Queen Mary University of London, Kazakh National University, and Satbayev University.">
+  <meta name="description" content="Bolys Sabitbek’s courses in functional analysis, data science, evolution equations and mechanics at universities in Belgium, the UK and Kazakhstan.">
   <link rel="canonical" href="https://sabitbekbolys.github.io/teaching.html">
   <link rel="alternate" hreflang="en" href="https://sabitbekbolys.github.io/teaching.html">
   <link rel="alternate" hreflang="kk" href="https://sabitbekbolys.github.io/kk/teaching.html">
   <link rel="alternate" hreflang="x-default" href="https://sabitbekbolys.github.io/teaching.html">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/style.css">
   <!-- Structured data (schema.org) for search engines and AI tools -->
   <script type="application/ld+json">
@@ -51,10 +50,11 @@
   </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="index.html"><span class="brand-mark">&#8706;</span>Bolys Sabitbek</a>
+    <a class="brand" href="index.html"><img class="brand-mark" src="assets/favicon.svg" alt="" width="48" height="40">Bolys Sabitbek</a>
     <nav class="nav" id="site-nav" aria-label="Site navigation">
       <a href="index.html">About</a>
       <a href="publications.html">Publications</a>
@@ -72,101 +72,130 @@
 
 <section class="banner" aria-label="Page header">
   <canvas id="wave" data-variant="banner" aria-hidden="true"></canvas>
-  <div class="hero-content">
-    <p class="eyebrow">Lecturing &amp; mentoring</p>
+  <div class="wrap hero-content">
+    <p class="eyebrow">Bolys Sabitbek</p>
     <h1>Teaching</h1>
   </div>
+  <div class="wave-controls"></div>
 </section>
 
-<main>
+<main id="main">
   <section class="section">
-    <div class="wrap">
+    <div class="wrap document">
+      <nav class="contents" aria-label="On this page">
+        <p>On this page</p>
+        <a href="#lecturer">Courses taught</a>
+        <a href="#curriculum">Curriculum development</a>
+        <a href="#ta">Teaching assistant</a>
+        <a href="#mentoring">Research supervision</a>
+      </nav>
+      <div class="entries">
+        <p class="lede">How can we compare rental flats in London? A student in my
+        doctoral course at Queen Mary used principal component analysis to explore that
+        question. I like to start with a problem my students care about, then
+        ask them to explain why their method works and how they checked the result.</p>
 
-      <p class="sub-label" id="lecturer">Lecturer</p>
-      <ul class="timeline">
+        <h2 class="sub-label" id="lecturer">Courses taught</h2>
+        <ul class="timeline">
+          <!-- ───────────────────────────────────────────────────────────
+               ✏️  ADD NEW COURSE HERE
+               Copy the template below, paste it right after this comment
+               (newest first). Same template works in the "Teaching
+               assistant" list further down.
 
-        <!-- ───────────────────────────────────────────────────────────
-             ✏️  ADD NEW COURSE HERE
-             Copy the template below, paste it right after this comment
-             (newest first). Same template works in the "Teaching
-             assistant" list further down.
+               <li>
+                 <span class="when">Autumn 2026</span>
+                 <div class="what">
+                   <strong>Course Title</strong>
+                   <span class="where">Graduate course, University Name</span>
+                 </div>
+               </li>
+               ─────────────────────────────────────────────────────────── -->
+          <li>
+            <span class="when">Autumn 2025 &amp; 2026</span>
+            <div class="what">
+              <strong>Banach Spaces and Banach Algebras</strong>
+              <span class="where">Co-lecturer · Ghent University · Master’s course, C003012, 6 credits</span>
+              <p>My lectures cover the Stone–Weierstrass theorem, functional
+              calculus, the spectral theorem and the Gelfand–Naimark–Segal theorem.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">Spring 2023</span>
+            <div class="what">
+              <strong>Statistical Thinking and Engineering Mathematics</strong>
+              <span class="where">Co-designer and sole lecturer · Queen Mary University of London · Doctoral course</span>
+              <p>I taught probability, hypothesis testing, regression, matrix
+              algebra and principal component analysis at the Centre for Doctoral
+              Training in Data-Centric Engineering. Each student completed a data
+              project in Python, from a proposal through to a report and presentation.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">Autumn 2020</span>
+            <div class="what">
+              <strong>Second-Order Evolution Equations</strong>
+              <span class="where">Lecturer · Al-Farabi Kazakh National University · Master’s course taught in English</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">Autumn 2018</span>
+            <div class="what">
+              <strong>Theoretical Mechanics and Applications</strong>
+              <span class="where">Lecturer · Satbayev University · Undergraduate course</span>
+            </div>
+          </li>
+        </ul>
 
-             <li>
-               <span class="when">Fall 2026</span>
-               <div class="what">
-                 <strong>Course Title</strong>
-                 <span class="where">Graduate course, University Name</span>
-               </div>
-             </li>
-             ─────────────────────────────────────────────────────────── -->
-        <li>
-          <span class="when">Fall 2025, 2026</span>
-          <div class="what">
-            <strong>Banach Spaces and Banach Algebras</strong>
-            <span class="where">Master&rsquo;s course (C003012, 6 credits), Ghent University</span>
-            <p>Linear operators, dual spaces and the weak topology; the
-            Hahn&ndash;Banach and Banach&ndash;Alaoglu theorems and reflexivity;
-            representation of separable normed spaces as spaces of continuous
-            mappings; Baire&rsquo;s theorem, the Banach&ndash;Steinhaus, open
-            mapping and closed graph theorems; spectra and the
-            Gelfand&ndash;Mazur theorem; commutative Banach algebras,
-            C*-algebras and Banach algebras of continuous mappings on
-            topological spaces.</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">Spring 2023</span>
-          <div class="what">
-            <strong>Statistical Thinking and Engineering Mathematics</strong>
-            <span class="where">Graduate course, Centre for Doctoral Training in
-            Data-Centric Engineering, Queen Mary University of London</span>
-          </div>
-        </li>
-        <li>
-          <span class="when">Fall 2020</span>
-          <div class="what">
-            <strong>Second Order Evolution Equations</strong>
-            <span class="where">Graduate course, Kazakh National University</span>
-          </div>
-        </li>
-        <li>
-          <span class="when">Fall 2018</span>
-          <div class="what">
-            <strong>Theoretical Mechanics and Applications</strong>
-            <span class="where">Undergraduate course, Satbayev University</span>
-          </div>
-        </li>
-      </ul>
+        <h2 class="sub-label" id="curriculum">Curriculum development</h2>
+        <ul class="timeline">
+          <li>
+            <span class="when">2023</span>
+            <div class="what">
+              <strong>Queen Mary University of London</strong>
+              <p>I co-designed the doctoral module <em>Statistical Thinking and
+              Engineering Mathematics</em> and contributed to the <em>Diversifying
+              the Maths Curriculum</em> initiative.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2018</span>
+            <div class="what">
+              <strong>Satbayev University</strong>
+              <p>I wrote the English-language syllabus for <em>Introduction to Dynamics</em>.</p>
+            </div>
+          </li>
+        </ul>
 
-      <p class="sub-label" id="ta">Teaching assistant</p>
-      <ul class="timeline">
-        <li>
-          <span class="when">Fall 2017</span>
-          <div class="what">
-            <strong>Applied Problems of the Motion of an Artificial Satellite of the Planet</strong>
-            <span class="where">Kazakh National University</span>
-          </div>
-        </li>
-        <li>
-          <span class="when">Fall 2016</span>
-          <div class="what">
-            <strong>Celestial Mechanics</strong>
-            <span class="where">Kazakh National University</span>
-          </div>
-        </li>
-        <li>
-          <span class="when">Spring 2016</span>
-          <div class="what">
-            <strong>Applied Problems of Motion of an Artificial Satellite</strong>
-            <span class="where">Kazakh National University</span>
-          </div>
-        </li>
-      </ul>
+        <h2 class="sub-label" id="ta">Teaching assistant</h2>
+        <ul class="timeline">
+          <li>
+            <span class="when">Autumn 2017</span>
+            <div class="what">
+              <strong>Applied Problems of Motion of an Artificial Satellite</strong>
+              <span class="where">Al-Farabi Kazakh National University · Undergraduate course</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">Spring 2017</span>
+            <div class="what">
+              <strong>Celestial Mechanics</strong>
+              <span class="where">Al-Farabi Kazakh National University · Undergraduate course</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">Autumn 2016</span>
+            <div class="what">
+              <strong>Applied Problems of Motion of an Artificial Satellite</strong>
+              <span class="where">Al-Farabi Kazakh National University · Undergraduate course</span>
+            </div>
+          </li>
+        </ul>
 
-      <p class="sub-label" id="mentoring">Mentoring</p>
-      <p class="lede">Students I have supervised and their projects are listed on the
-      <a href="mentoring.html">Research mentoring</a> page.</p>
-
+        <h2 class="sub-label" id="mentoring">Research supervision</h2>
+        <p class="lede">See the <a href="mentoring.html">student projects I have supervised</a>
+        in analysis, data science and machine learning.</p>
+      </div>
     </div>
   </section>
 </main>
@@ -176,7 +205,7 @@
     <div>
       <p class="footer-eq">&#9633;u = 0</p>
       <p>&copy; 2026 Bolys Sabitbek &middot; Ghent Analysis &amp; PDE Center, Ghent University</p>
-      <p class="email">sabitbek.bolys [at] ugent.be</p>
+      <p class="email"><a href="mailto:sabitbek.bolys@ugent.be">sabitbek.bolys@ugent.be</a></p>
       <p><a href="https://github.com/sabitbekbolys/sabitbekbolys.github.io">Source on GitHub</a></p>
     </div>
     <ul class="footer-links" aria-label="Academic profiles">

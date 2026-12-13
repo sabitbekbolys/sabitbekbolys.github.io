@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0f7d6a"/>
-  <path d="M6 48 Q 14 40 22 48 T 38 48 T 54 48" fill="none" stroke="#bfe8de" stroke-width="2" opacity="0.7"/>
-  <text x="32" y="42" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="40" fill="#ffffff" text-anchor="middle">&#8706;</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 40" fill="none" stroke="#2559ce" stroke-linecap="round" stroke-width="2">
+  <style>@media(prefers-color-scheme:dark){svg{stroke:#90b3ff}}</style>
+  <path d="M2 14C8 14 9 3 15 3S26 25 33 25S41 14 46 14"/>
+  <path d="M2 18C8 18 9 7 15 7S26 29 33 29S41 18 46 18"/>
+  <path d="M2 22C8 22 9 11 15 11S26 33 33 33S41 22 46 22"/>
+  <path d="M2 26C8 26 9 15 15 15S26 37 33 37S41 26 46 26"/>
 </svg>

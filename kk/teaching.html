@@ -3,18 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="only light">
-  <meta name="theme-color" content="#fdfdfc">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
+  <script src="../js/site.js"></script>
   <title>Оқытушылық қызмет — Болыс Сәбитбек</title>
-  <meta name="description" content="Болыс Сәбитбектің оқытушылық қызметі: Лондондағы Queen Mary университетінде, әл-Фараби атындағы Қазақ ұлттық университетінде және Сәтбаев университетінде оқыған курстары, магистранттарға ғылыми жетекшілік.">
+  <meta name="description" content="Болыс Сәбитбектің Бельгия, Ұлыбритания және Қазақстан университеттерінде функционалдық анализ, деректерді талдау, эволюциялық теңдеулер және механика бойынша оқыған курстары.">
   <link rel="canonical" href="https://sabitbekbolys.github.io/kk/teaching.html">
   <link rel="alternate" hreflang="en" href="https://sabitbekbolys.github.io/teaching.html">
   <link rel="alternate" hreflang="kk" href="https://sabitbekbolys.github.io/kk/teaching.html">
   <link rel="alternate" hreflang="x-default" href="https://sabitbekbolys.github.io/teaching.html">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="../css/fonts.css">
   <link rel="stylesheet" href="../css/style.css">
   <!-- Structured data (schema.org) for search engines and AI tools -->
   <script type="application/ld+json">
@@ -51,16 +50,17 @@
   </script>
 </head>
 <body>
+<a class="skip" href="#main">Мазмұнға өту</a>
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand" href="index.html"><span class="brand-mark">&#8706;</span>Болыс Сәбитбек</a>
+    <a class="brand" href="index.html"><img class="brand-mark" src="../assets/favicon.svg" alt="" width="48" height="40">Болыс Сәбитбек</a>
     <nav class="nav" id="site-nav" aria-label="Сайт мәзірі">
-      <a href="index.html">Мен туралы</a>
-      <a href="publications.html">Еңбектер</a>
+      <a href="index.html">Өзім жайлы</a>
+      <a href="publications.html">Ғылыми мақалалар</a>
       <a href="teaching.html" aria-current="page">Оқыту</a>
-      <a href="mentoring.html">Жетекшілік</a>
-      <a href="outreach.html">Медиа</a>
+      <a href="mentoring.html">Тәлімгерлік</a>
+      <a href="outreach.html">Сұқбаттар</a>
       <a href="cv.html">CV</a>
     </nav>
     <nav class="lang" aria-label="Тіл / Language">
@@ -72,92 +72,125 @@
 
 <section class="banner" aria-label="Бет тақырыбы">
   <canvas id="wave" data-variant="banner" aria-hidden="true"></canvas>
-  <div class="hero-content">
-    <p class="eyebrow">Дәріс оқу және ғылыми жетекшілік</p>
+  <div class="wrap hero-content">
+    <p class="eyebrow">Болыс Сәбитбек</p>
     <h1>Оқытушылық қызмет</h1>
   </div>
+  <div class="wave-controls"></div>
 </section>
 
-<main>
+<main id="main">
   <section class="section">
-    <div class="wrap">
+    <div class="wrap document">
+      <nav class="contents" aria-label="Осы бетте">
+        <p>Осы бетте</p>
+        <a href="#lecturer">Пәндер</a>
+        <a href="#curriculum">Оқу бағдарламаларын әзірлеу</a>
+        <a href="#ta">Ассистенттік қызмет</a>
+        <a href="#mentoring">Тәлімгерлік</a>
+      </nav>
+      <div class="entries">
+        <p class="lede">Лондонда жалға берілетін пәтерлерді қалай салыстыруға
+        болады? Queen Mary университетінде курсыма қатысқан бір докторант осы сұраққа
+        жауап іздеп, бас компоненттер әдісін қолданды. Сабақты студенттерге
+        қызықты есептен бастағанды ұнатамын. Содан кейін олардан таңдаған
+        әдісінің неліктен тиімді екенін және нәтижені қалай тексергенін
+        түсіндіруді сұраймын.</p>
 
-      <p class="sub-label" id="lecturer">Дәріскер</p>
-      <ul class="timeline">
+        <h2 class="sub-label" id="lecturer">Дәріс оқыған пәндерім</h2>
+        <ul class="timeline">
+          <!-- ✏️  КУРС ҚОСУ
+               Төмендегі <li> … </li> блоктарының бірін
+               көшіріп, тізімнің басына қойыңыз (ең жаңасы бірінші).
+               Ағылшынша нұсқасы — ../teaching.html. -->
+          <li>
+            <span class="when">2025 және 2026, күз</span>
+            <div class="what">
+              <strong>Банах кеңістіктері және Банах алгебралары</strong>
+              <span class="where">Курс дәріскерлерінің бірі · Гент университеті · Магистратура, C003012, 6 кредит</span>
+              <p>Дәрістерімде Стоун–Вейерштрасс теоремасын, функционалдық
+              есептеуді, спектрлік теореманы және Гельфанд–Наймарк–Сигал
+              теоремасын қарастырамын.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2023, көктем</span>
+            <div class="what">
+              <strong lang="en">Statistical Thinking and Engineering Mathematics</strong>
+              <span class="where">Курс авторларының бірі әрі жалғыз дәріскер · Лондондағы Queen Mary университеті · Докторантура</span>
+              <p>Data-Centric Engineering докторлық даярлау орталығында
+              ықтималдық теориясы, статистикалық гипотезаларды тексеру, регрессия,
+              матрицалар алгебрасы және бас компоненттер әдісі бойынша дәріс оқыдым.
+              Әр докторант өз жобасын ұсынып, Python тілінде деректерді талдады,
+              есеп жазып, зерттеу нәтижелерін таныстырды.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2020, күз</span>
+            <div class="what">
+              <strong>Екінші ретті эволюциялық теңдеулер</strong>
+              <span class="where">Дәріскер · Әл-Фараби атындағы Қазақ ұлттық университеті · Ағылшын тіліндегі магистратура курсы</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2018, күз</span>
+            <div class="what">
+              <strong>Теориялық механика және оның қолданылуы</strong>
+              <span class="where">Дәріскер · Сәтбаев университеті · Бакалавриат</span>
+            </div>
+          </li>
+        </ul>
 
-        <!-- ✏️  КУРС ҚОСУ: төмендегі <li> … </li> блоктарының бірін
-             көшіріп, тізімнің басына қойыңыз (ең жаңасы бірінші).
-             Ағылшынша нұсқасы — ../teaching.html. -->
-        <li>
-          <span class="when">2025, 2026, күз</span>
-          <div class="what">
-            <strong>Банах кеңістіктері және Банах алгебралары</strong>
-            <span class="where">Магистратура курсы (C003012, 6 кредит), Гент университеті</span>
-            <p>Сызықтық операторлар, түйіндес кеңістіктер және әлсіз топология;
-            Хан&ndash;Банах және Банах&ndash;Алаоглу теоремалары, рефлексивтілік;
-            сепарабельді нормаланған кеңістіктерді үзіліссіз бейнелеулер
-            кеңістігі ретінде көрсету; Бэр теоремасы, Банах&ndash;Штейнгауз
-            теоремасы, ашық бейнелеу және тұйық график теоремалары; спектр
-            және Гельфанд&ndash;Мазур теоремасы; коммутативті Банах алгебралары,
-            C*-алгебралар және топологиялық кеңістіктегі үзіліссіз
-            бейнелеулердің Банах алгебралары.</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">2023, көктем</span>
-          <div class="what">
-            <strong>Statistical Thinking and Engineering Mathematics</strong>
-            <span class="where">Докторанттарға арналған курс, Data-Centric
-            Engineering докторлық даярлау орталығы, Лондондағы Queen Mary
-            университеті</span>
-          </div>
-        </li>
-        <li>
-          <span class="when">2020, күз</span>
-          <div class="what">
-            <strong>Екінші ретті эволюциялық теңдеулер</strong>
-            <span class="where">Магистратура курсы, әл-Фараби атындағы Қазақ
-            ұлттық университеті</span>
-          </div>
-        </li>
-        <li>
-          <span class="when">2018, күз</span>
-          <div class="what">
-            <strong>Теориялық механика және оның қолданылуы</strong>
-            <span class="where">Бакалавриат курсы, Сәтбаев университеті</span>
-          </div>
-        </li>
-      </ul>
+        <h2 class="sub-label" id="curriculum">Оқу бағдарламаларын әзірлеу</h2>
+        <ul class="timeline">
+          <li>
+            <span class="when">2023</span>
+            <div class="what">
+              <strong>Лондондағы Queen Mary университеті</strong>
+              <p>Әріптестеріммен бірге докторанттарға арналған <em lang="en">Statistical
+              Thinking and Engineering Mathematics</em> курсын әзірледім.
+              <em lang="en">Diversifying the Maths Curriculum</em> бастамасына да қатыстым.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">2018</span>
+            <div class="what">
+              <strong>Сәтбаев университеті</strong>
+              <p>«Динамикаға кіріспе» пәнінің оқу бағдарламасын ағылшын тілінде жаздым.</p>
+            </div>
+          </li>
+        </ul>
 
-      <p class="sub-label" id="ta">Ассистент</p>
-      <ul class="timeline">
-        <li>
-          <span class="when">2017, күз</span>
-          <div class="what">
-            <strong>Планетаның жасанды серігі қозғалысының қолданбалы есептері</strong>
-            <span class="where">Әл-Фараби атындағы Қазақ ұлттық университеті</span>
-          </div>
-        </li>
-        <li>
-          <span class="when">2016, күз</span>
-          <div class="what">
-            <strong>Аспан механикасы</strong>
-            <span class="where">Әл-Фараби атындағы Қазақ ұлттық университеті</span>
-          </div>
-        </li>
-        <li>
-          <span class="when">2016, көктем</span>
-          <div class="what">
-            <strong>Жасанды серік қозғалысының қолданбалы есептері</strong>
-            <span class="where">Әл-Фараби атындағы Қазақ ұлттық университеті</span>
-          </div>
-        </li>
-      </ul>
+        <h2 class="sub-label" id="ta">Ассистент ретінде өткізген сабақтарым</h2>
+        <ul class="timeline">
+          <li>
+            <span class="when">2017, күз</span>
+            <div class="what">
+              <strong>Жасанды серік қозғалысының қолданбалы есептері</strong>
+              <span class="where">Әл-Фараби атындағы Қазақ ұлттық университеті · Бакалавриат</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2017, көктем</span>
+            <div class="what">
+              <strong>Аспан механикасы</strong>
+              <span class="where">Әл-Фараби атындағы Қазақ ұлттық университеті · Бакалавриат</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2016, күз</span>
+            <div class="what">
+              <strong>Жасанды серік қозғалысының қолданбалы есептері</strong>
+              <span class="where">Әл-Фараби атындағы Қазақ ұлттық университеті · Бакалавриат</span>
+            </div>
+          </li>
+        </ul>
 
-      <p class="sub-label" id="mentoring">Ғылыми жетекшілік</p>
-      <p class="lede">Жетекшілік еткен студенттерім мен олардың жобалары
-      <a href="mentoring.html">Ғылыми жетекшілік</a> бетінде берілген.</p>
-
+        <h2 class="sub-label" id="mentoring">Тәлімгерлік</h2>
+        <p class="lede">Математикалық анализ, деректерді талдау және машиналық оқыту
+        салаларында <a href="mentoring.html">мен жетекшілік еткен студенттердің
+        жобаларымен</a> таныса аласыз.</p>
+      </div>
     </div>
   </section>
 </main>
@@ -167,7 +200,7 @@
     <div>
       <p class="footer-eq">&#9633;u = 0</p>
       <p>&copy; 2026 Болыс Сәбитбек &middot; Ghent Analysis &amp; PDE Center, Гент университеті</p>
-      <p class="email">sabitbek.bolys [at] ugent.be</p>
+      <p class="email"><a href="mailto:sabitbek.bolys@ugent.be">sabitbek.bolys@ugent.be</a></p>
       <p><a href="https://github.com/sabitbekbolys/sabitbekbolys.github.io">Сайттың бастапқы коды GitHub-та</a></p>
     </div>
     <ul class="footer-links" aria-label="Ғылыми профильдер">
